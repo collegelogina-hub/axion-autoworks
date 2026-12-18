@@ -1,0 +1,288 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >> endobj
+3 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >> endobj
+6 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 7 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >> endobj
+7 0 obj << /Length 8842 >> stream
+0.035 0.039 0.051 rg 0 719.89 595.28 122 re f
+0.937 0.137 0.235 rg 0 715.89 595.28 4 re f
+1.000 1.000 1.000 rg
+42.16 782.21 m
+52.24 805.25 l
+56.56 805.25 l
+63.04 782.21 l
+58.72 782.21 l
+54.04 799.85 l
+46.48 782.21 l
+h f
+0.937 0.137 0.235 rg
+48.64 791.21 m
+57.64 791.21 l
+58.36 788.33 l
+47.56 788.33 l
+h f
+1.000 1.000 1.000 rg
+67.36 805.25 m
+72.04 805.25 l
+86.08 782.21 l
+81.40 782.21 l
+h f
+1.000 1.000 1.000 rg
+64.84 782.21 m
+72.69 792.46 l
+74.76 789.05 l
+69.52 782.21 l
+h f
+1.000 1.000 1.000 rg
+77.24 798.41 m
+82.48 805.25 l
+87.16 805.25 l
+79.31 795.00 l
+h f
+BT /F2 20 Tf 1.000 1.000 1.000 rg 96.00 803.89 Td (AXION AUTOWORKS) Tj ET
+BT /F2 9.5 Tf 0.937 0.137 0.235 rg 96.00 787.89 Td (COMPLETE USER, OPERATIONS & TECHNICAL SYSTEM MANUAL) Tj ET
+BT /F1 8.5 Tf 0.796 0.835 0.882 rg 40.00 759.89 Td (Frontend \(React 19 + Vite + TS\)  |  Vercel Serverless API  |  Django REST + Channels) Tj ET
+BT /F1 8 Tf 0.580 0.639 0.722 rg 40.00 744.89 Td (Live URL: https://axion-autoworks.vercel.app/  |  Updated Production Edition  |  2026-12-08) Tj ET
+0.035 0.039 0.051 rg 40 669.89 515.28 20 re f
+0.937 0.137 0.235 rg 40 669.89 4 20 re f
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 50.00 676.39 Td (1. PLATFORM OVERVIEW & DEPLOYMENT MODES) Tj ET
+BT /F1 8.8 Tf 0.200 0.255 0.333 rg 40.00 659.89 Td (Axion Autoworks is a full-stack automotive detailing, diagnostics, and mechanical service management) Tj ET
+BT /F1 8.8 Tf 0.200 0.255 0.333 rg 40.00 646.89 Td (platform built for Cars, SUVs, Bikes, and Scooters. It features a dark Obsidian Black \(#090A0D\), Crimson) Tj ET
+BT /F1 8.8 Tf 0.200 0.255 0.333 rg 40.00 633.89 Td (Red \(#EF233C\), and Pure White \(#FFFFFF\) design system with responsive desktop and mobile PWA support.) Tj ET
+0.937 0.137 0.235 rg 44.00 620.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 618.89 Td (Frontend Stack:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 125.47 618.89 Td ( React 19, TypeScript, Vite 8, Tailwind CSS v4, React Router v7, Framer Motion,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 606.39 Td (GSAP, Three.js, Lucide Icons, PWA Service Worker \(axion-app-v2\).) Tj ET
+0.937 0.137 0.235 rg 44.00 595.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 593.89 Td (Vercel Serverless Runtime:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 177.15 593.89 Td ( frontend/api/index.mjs \(REST API\), invoice_pdf.mjs \(Multi-page A4) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 581.39 Td (Vector PDF\), qr.mjs \(Model-2 QR Matrix\), seed_data.json, optional Upstash Redis/Vercel KV) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 568.89 Td (persistence + os.tmpdir\(\) fallback.) Tj ET
+0.937 0.137 0.235 rg 44.00 558.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 556.39 Td (Django Backend Stack:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 153.66 556.39 Td ( Django + Django REST Framework, SimpleJWT, Django Channels + ASGI) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 543.89 Td (\(WebSockets\), ReportLab \(PDF\), SQLite/PostgreSQL across 7 modular apps.) Tj ET
+0.035 0.039 0.051 rg 40 507.39 515.28 20 re f
+0.937 0.137 0.235 rg 40 507.39 4 20 re f
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 50.00 513.89 Td (2. PUBLIC & CUSTOMER FEATURES \(START TO END\)) Tj ET
+0.937 0.137 0.235 rg 40 483.39 3 11 re f
+BT /F2 10 Tf 0.035 0.039 0.051 rg 48.00 484.89 Td (Public Routes) Tj ET
+0.937 0.137 0.235 rg 44.00 477.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 475.39 Td (/ \(HomePage\):) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 116.07 475.39 Td ( Hero banner, Quick Book entry, 4 category links, Active Booking card, Special) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 462.89 Td (Offers strip, Loyalty Credits balance, and verified customer reviews.) Tj ET
+0.937 0.137 0.235 rg 44.00 452.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 450.39 Td (/services \(ServicesPage\):) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 172.45 450.39 Td ( 16+ service packages with Vehicle Type filters \(Car, SUV, Bike,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 437.89 Td (Scooter\), category filter, add-on breakdown, and 250ms debounced search with AbortController.) Tj ET
+0.937 0.137 0.235 rg 44.00 427.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 425.39 Td (/offers \(OffersPage\):) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 153.66 425.39 Td ( Promotions hub with Available, Qualified For You, Redeemed, and Expired) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 412.89 Td (tabs.) Tj ET
+0.937 0.137 0.235 rg 44.00 402.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 400.39 Td (/advisor \(AdvisorPage\):) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 163.05 400.39 Td ( Smart Service Recommendation Engine \(POST /catalog/recommendations/\)) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 387.89 Td (matching vehicle type, symptoms, and desired services to scored packages.) Tj ET
+0.937 0.137 0.235 rg 44.00 377.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 375.39 Td (/book \(BookPage\):) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 134.87 375.39 Td ( 4-step booking wizard: \(1\) Vehicle selection or new vehicle with save_vehicle) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 362.89 Td (auto-save, \(2\) Services & Add-ons, \(3\) Live bay slots respecting opening) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 350.39 Td (hours/holidays/duration, \(4\) Promo & Loyalty Credits checkout preview + strict validation) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 337.89 Td (\(10-digit phone, valid email, non-past date\).) Tj ET
+0.937 0.137 0.235 rg 44.00 327.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 325.39 Td (/track \(TrackBookingPage\):) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 177.15 325.39 Td ( Live status tracker with QR verification banner \(GET) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 312.89 Td (/invoices/verify/:ref/\), 6-stage timeline, Before/After Technician Photo slider, Preview Invoice) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 300.39 Td (modal, A4 PDF download, Activity Log, and Support Callback form.) Tj ET
+0.937 0.137 0.235 rg 44.00 289.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 287.89 Td (/login \(LoginPage\):) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 144.26 287.89 Td ( Unified Customer & Staff Sign-In \(supports Email, 10-digit Phone, or) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 275.39 Td (Username + Eye password toggle\), Create Account \(100 welcome credits\), auto-redirect for) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 262.89 Td (signed-in users.) Tj ET
+0.937 0.137 0.235 rg 40 236.39 3 11 re f
+BT /F2 10 Tf 0.035 0.039 0.051 rg 48.00 237.89 Td (Customer Garage & Loyalty Routes \(/dashboard, /credits\)) Tj ET
+0.937 0.137 0.235 rg 44.00 230.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 228.39 Td (/dashboard \(CustomerDashboardPage\):) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 219.43 228.39 Td ( 4 tabs with skeleton loaders and silent 12s background) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 215.89 Td (refresh: \(1\) Bookings & Status \(Track Live, Reschedule request, Confirm Cancel popup with auto) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 203.39 Td (credit refund, Rate Service 1-5 stars, Corporate Invoice Preview, Service History\), \(2\) My) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 190.89 Td (Vehicles \(add/remove with confirmation popup + per-vehicle Service History\), \(3\) Maintenance) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 178.39 Td (Reminders \(computed days since service + Notification Centre\), \(4\) Profile Settings + Need Help?) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 165.89 Td (support callback modal.) Tj ET
+0.937 0.137 0.235 rg 44.00 155.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 153.39 Td (/credits \(CreditsPage\):) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 163.05 153.39 Td ( Loyalty wallet showing available balance, monetary value,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 140.89 Td (earned/redeemed totals, 30-day expiry summary, and color-coded transaction ledger \(+ green for) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 128.39 Td (earned/refunded, - red for redeemed\).) Tj ET
+0.035 0.039 0.051 rg 40 91.89 515.28 20 re f
+0.937 0.137 0.235 rg 40 91.89 4 20 re f
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 50.00 98.39 Td (3. OWNER & STAFF WORKSHOP CONSOLE \(/OWNER\)) Tj ET
+0.937 0.137 0.235 rg 44.00 83.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 81.89 Td (Silent 10s Background Polling:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 195.94 81.89 Td ( OwnerDashboardPage uses an in-flight request lock, sequence) Tj ET
+0.886 0.910 0.941 RG 0.8 w 40 42 m 555.28 42 l S
+BT /F1 7.8 Tf 0.392 0.455 0.545 rg 40.00 28.00 Td (Axion Autoworks  |  Complete Frontend, Backend, Security & Operations Manual) Tj ET
+BT /F2 7.8 Tf 0.035 0.039 0.051 rg 510.28 28.00 Td (Page 1) Tj ET
+endstream endobj
+8 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 9 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >> endobj
+9 0 obj << /Length 9492 >> stream
+0.035 0.039 0.051 rg 0 805.89 595.28 36 re f
+0.937 0.137 0.235 rg 0 803.89 595.28 2 re f
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 40.00 819.89 Td (AXION AUTOWORKS   COMPLETE SYSTEM MANUAL) Tj ET
+BT /F1 8.5 Tf 0.796 0.835 0.882 rg 507.28 819.89 Td (Page 2) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 783.89 Td (counter, 15s local mutation protection, and ID-keyed reconciliation so Pending Approval Queue) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 771.39 Td (and Job Sheet never flicker or drop records. New incoming PENDING bookings trigger a live toast) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 758.89 Td (& optional sound chime.) Tj ET
+0.937 0.137 0.235 rg 44.00 748.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 746.39 Td (Tab 1   Live Queue & Bookings:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 195.94 746.39 Td ( 4 KPI cards \(Needs Approval, On Floor, Today's Billing, Bay) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 733.89 Td (Capacity\), Revenue & Booking Trend chart, Car/Bike mix, Expenses & Net Profit tracker \(+ Expense) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 721.39 Td (modal with confirm delete\), Pending Approval Queue, Callbacks Inbox \(mark RESOLVED\), and) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 708.89 Td (Workshop Job Sheet with Export CSV.) Tj ET
+0.937 0.137 0.235 rg 44.00 698.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 696.39 Td (Owner Booking Modal:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 148.96 696.39 Td ( Workflow actions enforced by ALLOWED_TRANSITIONS \(Accept, Reject with) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 683.89 Td (reason, Reschedule, Mark Arrived, Start Service, Mark Completed, Cancel with credit refund\),) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 671.39 Td (Technician Assignment, Cash/UPI/Card payment collection \(with duplicate-PAID protection &) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 658.89 Td (completed-unpaid instruction prompt\), Send Reminder, Preview Invoice, PDF Invoice, WhatsApp) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 646.39 Td (Invoice + Retry, Internal Notes, and compressed Before/After Inspection Photos upload.) Tj ET
+0.937 0.137 0.235 rg 44.00 635.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 633.89 Td (Tab 2   Calendar & Slots:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 172.45 633.89 Td ( Daily, Weekly, and Monthly schedule views with status & service) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 621.39 Td (filters plus bay/date slot blocking \(/admin/blocked-slots/\).) Tj ET
+0.937 0.137 0.235 rg 44.00 610.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 608.89 Td (Tab 3   Services Catalogue:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 181.85 608.89 Td ( Full CRUD for services & pricing \(/admin/services/\) with delete) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 596.39 Td (confirmation and instant Navbar catalog cache invalidation.) Tj ET
+0.937 0.137 0.235 rg 44.00 585.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 583.89 Td (Tab 4   Marketing: Offers & Rewards:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 224.13 583.89 Td ( Full CRUD for promotional offers \(/admin/offers/\), campaign) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 571.39 Td (stats \(/admin/offers/stats/\), loyalty rules config \(/admin/loyalty-config/\), and manual customer) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 558.89 Td (credit adjustments \(/admin/credits/adjust/\).) Tj ET
+0.937 0.137 0.235 rg 44.00 548.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 546.39 Td (Tab 5   Settings, Bays & Staff:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 200.64 546.39 Td ( Update garage profile/tax/payment policies, add & toggle Service) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 533.89 Td (Bays \(/admin/bays/\), add & manage Technicians/Managers \(/auth/staff/\), and view live) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 521.39 Td (Notification Dispatch Logs.) Tj ET
+0.035 0.039 0.051 rg 40 484.89 515.28 20 re f
+0.937 0.137 0.235 rg 40 484.89 4 20 re f
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 50.00 491.39 Td (4. CORPORATE A4 PDF INVOICE & QR SYSTEM) Tj ET
+0.937 0.137 0.235 rg 44.00 476.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 474.89 Td (Multi-Page A4 Vector PDF:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 172.45 474.89 Td ( invoice_pdf.mjs generates selectable-text A4 PDFs with automatic) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 462.39 Td (page-break pagination \(running header & page-numbered footer\), Obsidian Black-Red-White theme,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 449.89 Td (vector AX monogram logo, and vector Car or Motorcycle silhouettes.) Tj ET
+0.937 0.137 0.235 rg 44.00 439.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 437.39 Td (Financial & Tax Accuracy:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 172.45 437.39 Td ( Reflects real booking snapshots: itemized services & add-ons,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 424.89 Td (promotional offer discounts, wallet credit redemptions, CGST/SGST split \(for INR\) or tax %,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 412.39 Td (Grand Total bar, Amount Paid & Payment Mode, Balance Due, and Loyalty Credits Earned.) Tj ET
+0.937 0.137 0.235 rg 44.00 401.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 399.89 Td (Scannable QR & Public Verify:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 191.24 399.89 Td ( qr.mjs embeds a Model-2 ECC-M vector QR code encoding) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 387.39 Td (/track?ref=AXN-...; GET /api/v1/invoices/verify/:ref/ verifies authenticity without leaking PII.) Tj ET
+0.035 0.039 0.051 rg 40 350.89 515.28 20 re f
+0.937 0.137 0.235 rg 40 350.89 4 20 re f
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 50.00 357.39 Td (5. SECURITY, VALIDATION, CACHING & PERSISTENCE) Tj ET
+0.937 0.137 0.235 rg 44.00 342.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 340.89 Td (Authentication & Passwords:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 181.85 340.89 Td ( HMAC-SHA256 JWT access/refresh tokens; scrypt salted password) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 328.39 Td (hashing \(crypto.scryptSync + timingSafeEqual\); sliding-window per-IP rate limiting \(HTTP 429\) on) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 315.89 Td (login, register, and support callback.) Tj ET
+0.937 0.137 0.235 rg 44.00 305.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 303.39 Td (Strict Data Isolation:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 158.36 303.39 Td ( Customer bookings and invoices are strictly scoped to the authenticated) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 290.89 Td (user; logout clears tokens, localStorage caches, and cookies.) Tj ET
+0.937 0.137 0.235 rg 44.00 280.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 278.39 Td (Header & Traffic Safety:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 167.75 278.39 Td ( X-Axion-Bks strips base64 photos and caps payload < 5.2KB to prevent) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 265.89 Td (HTTP 431; Navbar caches catalog data for 60s; ServicesPage uses 250ms debounce +) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 253.39 Td (AbortController.) Tj ET
+0.937 0.137 0.235 rg 44.00 242.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 240.89 Td (HTTP Headers & CORS:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 148.96 240.89 Td ( vercel.json enforces X-Content-Type-Options: nosniff, X-Frame-Options:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 228.39 Td (DENY, Referrer-Policy, and Permissions-Policy; index.mjs restricts CORS to Vercel & localhost) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 215.89 Td (origins.) Tj ET
+0.035 0.039 0.051 rg 40 179.39 515.28 20 re f
+0.937 0.137 0.235 rg 40 179.39 4 20 re f
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 50.00 185.89 Td (6. COMPLETE REST & WEBSOCKET API REFERENCE \(/API/V1\)) Tj ET
+0.937 0.137 0.235 rg 44.00 171.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 169.39 Td (Auth & Staff:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 116.07 169.39 Td ( POST /auth/register/, /auth/login/ \(email/phone/username\), /auth/refresh/,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 156.89 Td (/auth/logout/; GET/PATCH /auth/me/, /auth/profile/; GET/POST /auth/staff/, PATCH) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 144.39 Td (/auth/staff/:id/.) Tj ET
+0.937 0.137 0.235 rg 44.00 133.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 131.89 Td (Public & Booking:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 134.87 131.89 Td ( GET /settings/public/, /reviews/, /offers/, /catalog/vehicle-types/,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 119.39 Td (/catalog/categories/, /catalog/services/, /bookings/availability/, /invoices/verify/:ref/; POST) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 106.89 Td (/catalog/recommendations/, /bookings/checkout-preview/, /bookings/, /bookings/track/,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 94.39 Td (/support/callback/.) Tj ET
+0.937 0.137 0.235 rg 44.00 83.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 81.89 Td (Customer:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 97.28 81.89 Td ( GET /customer/bookings/, /customer/vehicles/, /customer/reminders/,) Tj ET
+0.886 0.910 0.941 RG 0.8 w 40 42 m 555.28 42 l S
+BT /F1 7.8 Tf 0.392 0.455 0.545 rg 40.00 28.00 Td (Axion Autoworks  |  Complete Frontend, Backend, Security & Operations Manual) Tj ET
+BT /F2 7.8 Tf 0.035 0.039 0.051 rg 510.28 28.00 Td (Page 2) Tj ET
+endstream endobj
+10 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 11 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >> endobj
+11 0 obj << /Length 3683 >> stream
+0.035 0.039 0.051 rg 0 805.89 595.28 36 re f
+0.937 0.137 0.235 rg 0 803.89 595.28 2 re f
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 40.00 819.89 Td (AXION AUTOWORKS   COMPLETE SYSTEM MANUAL) Tj ET
+BT /F1 8.5 Tf 0.796 0.835 0.882 rg 507.28 819.89 Td (Page 3) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 783.89 Td (/customer/notifications/, /customer/credits/, /customer/invoices/:ref/,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 771.39 Td (/customer/invoices/:ref/pdf/; POST /customer/bookings/:ref/cancel/, /request-reschedule/,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 758.89 Td (/review/; POST/DELETE /customer/vehicles/.) Tj ET
+0.937 0.137 0.235 rg 44.00 748.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 746.39 Td (Admin \(/admin/*\):) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 134.87 746.39 Td ( GET /overview/, /bookings/, /bookings/:id/, /categories/, /vehicle-types/,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 733.89 Td (/offers/stats/, /credits/customers/, /notifications/, /expenses/, /support-requests/; POST) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 721.39 Td (/bookings/:id/transition/, /payment/, /notes/, /photos/, /assign-staff/,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 708.89 Td (/send-whatsapp-invoice/, /notifications/remind/:id/, /whatsapp-logs/:id/retry/,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 696.39 Td (/credits/adjust/; CRUD /services/, /offers/, /bays/, /blocked-slots/, /expenses/; PATCH) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 683.89 Td (/settings/, /loyalty-config/, /support-requests/:id/.) Tj ET
+0.937 0.137 0.235 rg 44.00 673.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 671.39 Td (WebSockets \(Django ASGI\):) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 172.45 671.39 Td ( /ws/owner/bookings/?token=JWT and) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 658.89 Td (/ws/customer/bookings/:ref/?contact=... for real-time updates when running the Django Channels) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 646.39 Td (backend.) Tj ET
+0.035 0.039 0.051 rg 40 609.89 515.28 20 re f
+0.937 0.137 0.235 rg 40 609.89 4 20 re f
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 50.00 616.39 Td (7. DEPLOYMENT & PRODUCTION CHECKLIST) Tj ET
+0.937 0.137 0.235 rg 44.00 601.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 599.89 Td (Deploy Frontend + Serverless:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 191.24 599.89 Td ( Run 'npx vercel --prod' inside frontend/ to deploy the latest SPA) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 587.39 Td (and /api/index.mjs to https://axion-autoworks.vercel.app/.) Tj ET
+0.937 0.137 0.235 rg 44.00 576.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 574.89 Td (Recommended Vercel Env Vars:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 186.54 574.89 Td ( Set JWT_SECRET \(strong random key\), OWNER_PASSWORD \(custom owner) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 562.39 Td (password\), and KV_REST_API_URL + KV_REST_API_TOKEN \(Upstash Redis\) for cross-device persistent) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 549.89 Td (storage.) Tj ET
+0.937 0.137 0.235 rg 44.00 539.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 537.39 Td (Local Development:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 139.56 537.39 Td ( Run 'npm install && npx vercel dev' inside frontend/ for full local testing) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 524.89 Td (with serverless API routes.) Tj ET
+0.886 0.910 0.941 RG 0.8 w 40 42 m 555.28 42 l S
+BT /F1 7.8 Tf 0.392 0.455 0.545 rg 40.00 28.00 Td (Axion Autoworks  |  Complete Frontend, Backend, Security & Operations Manual) Tj ET
+BT /F2 7.8 Tf 0.035 0.039 0.051 rg 510.28 28.00 Td (Page 3) Tj ET
+endstream endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000128 00000 n 
+0000000198 00000 n 
+0000000273 00000 n 
+0000000351 00000 n 
+0000000503 00000 n 
+0000009397 00000 n 
+0000009549 00000 n 
+0000019093 00000 n 
+0000019247 00000 n 
+trailer << /Size 12 /Root 1 0 R >>
+startxref
+22983
+%%EOF

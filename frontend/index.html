@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#090A0D" />
+    <meta name="description" content="Axion Autoworks — Precision automotive detailing, diagnostics, ceramic coating, and mechanical care for cars and bikes. Book live workshop bays and track service status." />
+    <meta property="og:title" content="Axion Autoworks — Precision Detailing & Mechanical Care" />
+    <meta property="og:description" content="Book dedicated workshop bays, track live vehicle status, manage loyalty credits, and download A4 GST invoices." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/images/hero-mechanic-bay.jpg" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Axion" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <title>Axion Autoworks — Precision Detailing &amp; Mechanical Care</title>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/icon-192.png" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("axion_theme") || "light";
+          if (t === "light" || t === "dark") {
+            document.documentElement.setAttribute("data-theme", t);
+            document.documentElement.style.colorScheme = t;
+          }
+          var raw = localStorage.getItem("axion_brand_cache");
+          if (!raw) return;
+          var b = JSON.parse(raw);
+          if (b.garage_name) {
+            document.title = b.garage_name + (b.tagline ? " \u2014 " + b.tagline : "");
+          }
+          var accent = /^#[0-9A-Fa-f]{3,8}$/.test(b.brand_color || "") ? b.brand_color : "#EF233C";
+          document.documentElement.style.setProperty("--axion-accent", accent);
+          var initials = ((b.garage_name || "AA").trim().split(/\s+/).filter(Boolean).slice(0, 2).map(function (w) { return w.charAt(0).toUpperCase(); }).join("") || "AA").replace(/[^A-Z0-9]/g, "") || "AA";
+          var svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#111318"/><rect x="2.5" y="2.5" width="59" height="59" rx="12" fill="none" stroke="' + accent + '" stroke-width="4"/><text x="32" y="40" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800" fill="#FFFFFF">' + initials + '</text></svg>';
+          var iconHref = (b.logo_url && String(b.logo_url).trim()) || ("data:image/svg+xml;utf8," + encodeURIComponent(svg));
+          var iconEl = document.querySelector('link[rel="icon"]');
+          if (iconEl) {
+            if (iconHref.indexOf("data:image/svg+xml") === 0) { iconEl.type = "image/svg+xml"; } else { iconEl.removeAttribute("type"); }
+            iconEl.href = iconHref;
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preload" as="image" href="/images/hero-mechanic-bay.jpg" fetchpriority="high" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
+  </head>
+  <body class="bg-[#090A0D] text-[#F8FAFC] antialiased selection:bg-[#EF233C]/30 selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,1343 @@
+{
+  "vehicle_types": [
+    {
+      "id": 1,
+      "name": "Car",
+      "slug": "car",
+      "icon": "car",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": 2,
+      "name": "SUV / 4x4",
+      "slug": "suv",
+      "icon": "truck",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": 3,
+      "name": "Bike",
+      "slug": "bike",
+      "icon": "bike",
+      "is_active": true,
+      "sort_order": 3
+    },
+    {
+      "id": 4,
+      "name": "Scooter",
+      "slug": "scooter",
+      "icon": "gauge",
+      "is_active": true,
+      "sort_order": 4
+    }
+  ],
+  "services": [
+    {
+      "id": 11,
+      "category": 1,
+      "category_name": "Car Washing",
+      "category_slug": "car-washing",
+      "name": "Express High-Pressure Wash & Vacuum",
+      "slug": "express-high-pressure-wash-vacuum",
+      "description": "Fast daily-maintenance exterior pressure rinse, foam body wash, quick interior vacuum, and clear glass wipe.",
+      "compatible_vehicle_types": [
+        1,
+        2
+      ],
+      "compatible_vehicle_type_details": [
+        {
+          "id": 1,
+          "name": "Car",
+          "slug": "car",
+          "icon": "car",
+          "is_active": true,
+          "sort_order": 1
+        },
+        {
+          "id": 2,
+          "name": "SUV / 4x4",
+          "slug": "suv",
+          "icon": "truck",
+          "is_active": true,
+          "sort_order": 2
+        }
+      ],
+      "pricing_type": "FIXED",
+      "base_price": "499.00",
+      "estimated_duration_minutes": 30,
+      "included_work": [
+        "Wheel arch & lower sill high-pressure flush",
+        "pH-neutral active foam body wash",
+        "Cabin floor mat & seat quick vacuum",
+        "Streak-free windshield & mirror wipe"
+      ],
+      "image": null,
+      "image_url": "/images/service-wash.jpg",
+      "resolved_image_url": "/images/service-wash.jpg",
+      "addons": [
+        {
+          "id": 12,
+          "service": 11,
+          "name": "Dashboard UV Satin Dress",
+          "description": "Non-greasy matte interior trim shield",
+          "price": "199.00",
+          "duration_minutes": 10,
+          "is_active": true
+        }
+      ],
+      "is_popular": false,
+      "is_active": true,
+      "created_at": "2026-12-03T17:30:27.521621+05:30",
+      "updated_at": "2026-12-03T17:30:27.521655+05:30"
+    },
+    {
+      "id": 1,
+      "category": 1,
+      "category_name": "Car Washing",
+      "category_slug": "car-washing",
+      "name": "Precision Snow Foam Car Wash",
+      "slug": "precision-snow-foam-car-wash",
+      "description": "Thick pH-neutral snow foam pre-soak, microfiber two-bucket wash, alloy wheel decontamination, underbody rinse, and streak-free glass finish.",
+      "compatible_vehicle_types": [
+        1,
+        2
+      ],
+      "compatible_vehicle_type_details": [
+        {
+          "id": 1,
+          "name": "Car",
+          "slug": "car",
+          "icon": "car",
+          "is_active": true,
+          "sort_order": 1
+        },
+        {
+          "id": 2,
+          "name": "SUV / 4x4",
+          "slug": "suv",
+          "icon": "truck",
+          "is_active": true,
+          "sort_order": 2
+        }
+      ],
+      "pricing_type": "FIXED",
+      "base_price": "799.00",
+      "estimated_duration_minutes": 45,
+      "included_work": [
+        "pH-neutral snow foam pre-wash",
+        "Alloy wheel & brake dust deep clean",
+        "Microfiber hand wash & compressed air dry",
+        "Interior vacuum & dashboard wipe-down",
+        "Tire dressing & glass polish"
+      ],
+      "image": null,
+      "image_url": "/images/hero-studio-car.jpg",
+      "resolved_image_url": "/images/hero-studio-car.jpg",
+      "addons": [
+        {
+          "id": 1,
+          "service": 1,
+          "name": "Underbody Anti-Rust Rinse",
+          "description": "High-pressure under-chassis wash",
+          "price": "299.00",
+          "duration_minutes": 15,
+          "is_active": true
+        },
+        {
+          "id": 2,
+          "service": 1,
+          "name": "Spray Ceramic Top-Coat",
+          "description": "90-day hydrophobic gloss booster",
+          "price": "499.00",
+          "duration_minutes": 20,
+          "is_active": true
+        }
+      ],
+      "is_popular": true,
+      "is_active": true,
+      "created_at": "2026-12-02T12:22:30.923791+05:30",
+      "updated_at": "2026-12-03T17:30:27.255785+05:30"
+    },
+    {
+      "id": 2,
+      "category": 2,
+      "category_name": "Bike Washing",
+      "category_slug": "bike-washing",
+      "name": "Two-Wheeler Foam Wash & Chain Care",
+      "slug": "two-wheeler-foam-wash-chain-care",
+      "description": "Safe low-pressure sensor-friendly foam wash for motorcycles and scooters, paired with chain degreasing and ceramic chain lubrication.",
+      "compatible_vehicle_types": [
+        3,
+        4
+      ],
+      "compatible_vehicle_type_details": [
+        {
+          "id": 3,
+          "name": "Bike",
+          "slug": "bike",
+          "icon": "bike",
+          "is_active": true,
+          "sort_order": 3
+        },
+        {
+          "id": 4,
+          "name": "Scooter",
+          "slug": "scooter",
+          "icon": "gauge",
+          "is_active": true,
+          "sort_order": 4
+        }
+      ],
+      "pricing_type": "FIXED",
+      "base_price": "349.00",
+      "estimated_duration_minutes": 35,
+      "included_work": [
+        "Sensor-safe snow foam wash",
+        "Chain & sprocket degreasing",
+        "O-ring safe synthetic chain lube",
+        "Matte/gloss tank & fairing protectant"
+      ],
+      "image": null,
+      "image_url": "/images/service-bike.jpg",
+      "resolved_image_url": "/images/service-bike.jpg",
+      "addons": [
+        {
+          "id": 3,
+          "service": 2,
+          "name": "Chrome & Exhaust Polishing",
+          "description": "Removes heat tarnish on pipes",
+          "price": "249.00",
+          "duration_minutes": 20,
+          "is_active": true
+        }
+      ],
+      "is_popular": true,
+      "is_active": true,
+      "created_at": "2026-12-02T12:22:30.977333+05:30",
+      "updated_at": "2026-12-03T17:30:27.341118+05:30"
+    },
+    {
+      "id": 12,
+      "category": 2,
+      "category_name": "Bike Washing",
+      "category_slug": "bike-washing",
+      "name": "Superbike Precision Wash & Teflon Coat",
+      "slug": "superbike-precision-wash-teflon-coat",
+      "description": "Delicate electronics-safe two-wheeler wash paired with chain cleaning, ceramic chain lube, and PTFE gloss protection.",
+      "compatible_vehicle_types": [
+        3,
+        4
+      ],
+      "compatible_vehicle_type_details": [
+        {
+          "id": 3,
+          "name": "Bike",
+          "slug": "bike",
+          "icon": "bike",
+          "is_active": true,
+          "sort_order": 3
+        },
+        {
+          "id": 4,
+          "name": "Scooter",
+          "slug": "scooter",
+          "icon": "gauge",
+          "is_active": true,
+          "sort_order": 4
+        }
+      ],
+      "pricing_type": "FIXED",
+      "base_price": "599.00",
+      "estimated_duration_minutes": 45,
+      "included_work": [
+        "Low-pressure micro-mist foam wash",
+        "Full chain, sprocket & swingarm degrease",
+        "PTFE synthetic wax coat on tank & fairing",
+        "Visor & digital cluster anti-static wipe"
+      ],
+      "image": null,
+      "image_url": "/images/hero-garage-bg.jpg",
+      "resolved_image_url": "/images/hero-garage-bg.jpg",
+      "addons": [],
+      "is_popular": false,
+      "is_active": true,
+      "created_at": "2026-12-03T17:30:27.550142+05:30",
+      "updated_at": "2026-12-03T17:30:27.550194+05:30"
+    },
+    {
+      "id": 13,
+      "category": 3,
+      "category_name": "Interior Cleaning",
+      "category_slug": "interior-cleaning",
+      "name": "Anti-Bacterial Steam & Stain Extraction",
+      "slug": "anti-bacterial-steam-stain-extraction",
+      "description": "Targeted interior wet-extraction and 140°C dry steam sanitizing for spilled drinks, muddy carpets, and fabric upholstery.",
+      "compatible_vehicle_types": [
+        1,
+        2
+      ],
+      "compatible_vehicle_type_details": [
+        {
+          "id": 1,
+          "name": "Car",
+          "slug": "car",
+          "icon": "car",
+          "is_active": true,
+          "sort_order": 1
+        },
+        {
+          "id": 2,
+          "name": "SUV / 4x4",
+          "slug": "suv",
+          "icon": "truck",
+          "is_active": true,
+          "sort_order": 2
+        }
+      ],
+      "pricing_type": "FIXED",
+      "base_price": "1299.00",
+      "estimated_duration_minutes": 60,
+      "included_work": [
+        "Deep extraction vacuuming across carpets & trunk",
+        "Targeted enzyme fabric spot & stain lift",
+        "Dry-steam vent & door-card sanitization",
+        "Anti-odor cabin mist treatment"
+      ],
+      "image": null,
+      "image_url": "/images/before-paint.jpg",
+      "resolved_image_url": "/images/before-paint.jpg",
+      "addons": [
+        {
+          "id": 13,
+          "service": 13,
+          "name": "Headliner Delicate Foam Clean",
+          "description": "Roof fabric stain safe clean",
+          "price": "499.00",
+          "duration_minutes": 25,
+          "is_active": true
+        }
+      ],
+      "is_popular": false,
+      "is_active": true,
+      "created_at": "2026-12-03T17:30:27.558599+05:30",
+      "updated_at": "2026-12-03T17:30:27.558632+05:30"
+    },
+    {
+      "id": 3,
+      "category": 3,
+      "category_name": "Interior Cleaning",
+      "category_slug": "interior-cleaning",
+      "name": "Deep Cabin Steam & Leather Spa",
+      "slug": "deep-cabin-steam-leather-spa",
+      "description": "Medical-grade dry steam sanitization across vents, carpets, and upholstery, followed by pH-balanced leather nourishment.",
+      "compatible_vehicle_types": [
+        1,
+        2
+      ],
+      "compatible_vehicle_type_details": [
+        {
+          "id": 1,
+          "name": "Car",
+          "slug": "car",
+          "icon": "car",
+          "is_active": true,
+          "sort_order": 1
+        },
+        {
+          "id": 2,
+          "name": "SUV / 4x4",
+          "slug": "suv",
+          "icon": "truck",
+          "is_active": true,
+          "sort_order": 2
+        }
+      ],
+      "pricing_type": "STARTING_FROM",
+      "base_price": "1899.00",
+      "estimated_duration_minutes": 90,
+      "included_work": [
+        "Deep extraction vacuuming of seats & mats",
+        "140°C dry steam sanitization of AC vents",
+        "Fabric stain treatment or leather conditioning",
+        "UV-matte trim & console dressing"
+      ],
+      "image": null,
+      "image_url": "/images/service-interior.jpg",
+      "resolved_image_url": "/images/service-interior.jpg",
+      "addons": [
+        {
+          "id": 4,
+          "service": 3,
+          "name": "Ozone Cabin Odor Neutralizer",
+          "description": "Eliminates persistent smoke/pet odors",
+          "price": "599.00",
+          "duration_minutes": 30,
+          "is_active": true
+        }
+      ],
+      "is_popular": false,
+      "is_active": true,
+      "created_at": "2026-12-02T12:22:30.994700+05:30",
+      "updated_at": "2026-12-03T17:30:27.360462+05:30"
+    },
+    {
+      "id": 4,
+      "category": 4,
+      "category_name": "Exterior Detailing",
+      "category_slug": "exterior-detailing",
+      "name": "2-Stage Paint Correction & Gloss Seal",
+      "slug": "two-stage-paint-correction",
+      "description": "Iron fallout removal, clay bar treatment, and dual-action machine compounding & polishing to remove up to 85% of swirl marks.",
+      "compatible_vehicle_types": [
+        1,
+        2,
+        3
+      ],
+      "compatible_vehicle_type_details": [
+        {
+          "id": 1,
+          "name": "Car",
+          "slug": "car",
+          "icon": "car",
+          "is_active": true,
+          "sort_order": 1
+        },
+        {
+          "id": 2,
+          "name": "SUV / 4x4",
+          "slug": "suv",
+          "icon": "truck",
+          "is_active": true,
+          "sort_order": 2
+        },
+        {
+          "id": 3,
+          "name": "Bike",
+          "slug": "bike",
+          "icon": "bike",
+          "is_active": true,
+          "sort_order": 3
+        }
+      ],
+      "pricing_type": "STARTING_FROM",
+      "base_price": "4499.00",
+      "estimated_duration_minutes": 180,
+      "included_work": [
+        "Iron & tar chemical decontamination",
+        "Fine-grade clay bar treatment",
+        "2-stage rotary/DA swirl & haze correction",
+        "6-month SiO2 polymer paint sealant"
+      ],
+      "image": null,
+      "image_url": "/images/service-detailing.jpg",
+      "resolved_image_url": "/images/service-detailing.jpg",
+      "addons": [
+        {
+          "id": 6,
+          "service": 4,
+          "name": "Windshield Rain Repellent",
+          "description": "Hydrophobic glass coating",
+          "price": "499.00",
+          "duration_minutes": 20,
+          "is_active": true
+        },
+        {
+          "id": 5,
+          "service": 4,
+          "name": "Headlight Restoration",
+          "description": "UV sanding & optical clear coat",
+          "price": "899.00",
+          "duration_minutes": 45,
+          "is_active": true
+        }
+      ],
+      "is_popular": true,
+      "is_active": true,
+      "created_at": "2026-12-02T12:22:31.009198+05:30",
+      "updated_at": "2026-12-03T17:30:27.376322+05:30"
+    },
+    {
+      "id": 14,
+      "category": 4,
+      "category_name": "Exterior Detailing",
+      "category_slug": "exterior-detailing",
+      "name": "1-Year Ceramic Hybrid Shield & Gloss Polish",
+      "slug": "one-year-ceramic-hybrid-shield",
+      "description": "Single-stage gloss enhancement polish sealed with a durable SiO2 ceramic-infused shield for deep hydrophobic beading.",
+      "compatible_vehicle_types": [
+        1,
+        2,
+        3
+      ],
+      "compatible_vehicle_type_details": [
+        {
+          "id": 1,
+          "name": "Car",
+          "slug": "car",
+          "icon": "car",
+          "is_active": true,
+          "sort_order": 1
+        },
+        {
+          "id": 2,
+          "name": "SUV / 4x4",
+          "slug": "suv",
+          "icon": "truck",
+          "is_active": true,
+          "sort_order": 2
+        },
+        {
+          "id": 3,
+          "name": "Bike",
+          "slug": "bike",
+          "icon": "bike",
+          "is_active": true,
+          "sort_order": 3
+        }
+      ],
+      "pricing_type": "STARTING_FROM",
+      "base_price": "6999.00",
+      "estimated_duration_minutes": 210,
+      "included_work": [
+        "Chemical iron & tar decontamination + clay bar",
+        "Single-stage DA gloss refining polish",
+        "12-month SiO2 hybrid ceramic paint shield",
+        "Hydrophobic trim & glass perimeter seal"
+      ],
+      "image": null,
+      "image_url": "/images/after-paint.jpg",
+      "resolved_image_url": "/images/after-paint.jpg",
+      "addons": [
+        {
+          "id": 14,
+          "service": 14,
+          "name": "Alloy Face Ceramic Coat",
+          "description": "Heat-resistant brake dust barrier",
+          "price": "1199.00",
+          "duration_minutes": 30,
+          "is_active": true
+        }
+      ],
+      "is_popular": true,
+      "is_active": true,
+      "created_at": "2026-12-03T17:30:27.570392+05:30",
+      "updated_at": "2026-12-03T17:30:27.570433+05:30"
+    },
+    {
+      "id": 5,
+      "category": 5,
+      "category_name": "Full Body Detailing",
+      "category_slug": "full-body-detailing",
+      "name": "9H Ceramic Armour Complete Package",
+      "slug": "ceramic-armour-complete-package",
+      "description": "Our flagship studio transformation: full exterior multi-stage paint correction, 9H ceramic coating, engine bay dressing, and deep interior spa.",
+      "compatible_vehicle_types": [
+        1,
+        2
+      ],
+      "compatible_vehicle_type_details": [
+        {
+          "id": 1,
+          "name": "Car",
+          "slug": "car",
+          "icon": "car",
+          "is_active": true,
+          "sort_order": 1
+        },
+        {
+          "id": 2,
+          "name": "SUV / 4x4",
+          "slug": "suv",
+          "icon": "truck",
+          "is_active": true,
+          "sort_order": 2
+        }
+      ],
+      "pricing_type": "STARTING_FROM",
+      "base_price": "11999.00",
+      "estimated_duration_minutes": 300,
+      "included_work": [
+        "3-stage mirror paint correction",
+        "Dual-layer 9H ceramic paint protection",
+        "Full interior steam & leather conditioning",
+        "Alloy wheel & glass ceramic coat",
+        "Engine bay safe degrease & satin dress"
+      ],
+      "image": null,
+      "image_url": "/images/hero-garage.jpg",
+      "resolved_image_url": "/images/hero-garage.jpg",
+      "addons": [
+        {
+          "id": 7,
+          "service": 5,
+          "name": "PPF Door Edge & Cup Guard",
+          "description": "Self-healing urethane film strips",
+          "price": "1499.00",
+          "duration_minutes": 30,
+          "is_active": true
+        }
+      ],
+      "is_popular": true,
+      "is_active": true,
+      "created_at": "2026-12-02T12:22:31.023726+05:30",
+      "updated_at": "2026-12-03T17:30:27.394500+05:30"
+    },
+    {
+      "id": 6,
+      "category": 6,
+      "category_name": "General Vehicle Servicing",
+      "category_slug": "general-vehicle-servicing",
+      "name": "40-Point Periodic Maintenance Service",
+      "slug": "40-point-periodic-maintenance",
+      "description": "Comprehensive mechanical health check covering fluids, filters, suspension, battery, OBD-II scan, and road-test verification.",
+      "compatible_vehicle_types": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "compatible_vehicle_type_details": [
+        {
+          "id": 1,
+          "name": "Car",
+          "slug": "car",
+          "icon": "car",
+          "is_active": true,
+          "sort_order": 1
+        },
+        {
+          "id": 2,
+          "name": "SUV / 4x4",
+          "slug": "suv",
+          "icon": "truck",
+          "is_active": true,
+          "sort_order": 2
+        },
+        {
+          "id": 3,
+          "name": "Bike",
+          "slug": "bike",
+          "icon": "bike",
+          "is_active": true,
+          "sort_order": 3
+        },
+        {
+          "id": 4,
+          "name": "Scooter",
+          "slug": "scooter",
+          "icon": "gauge",
+          "is_active": true,
+          "sort_order": 4
+        }
+      ],
+      "pricing_type": "STARTING_FROM",
+      "base_price": "2499.00",
+      "estimated_duration_minutes": 120,
+      "included_work": [
+        "OBD-II electronic fault code scan",
+        "Air, cabin & fuel filter inspection",
+        "Coolant, brake & steering fluid top-up",
+        "Suspension, bush & tire tread check",
+        "Battery load & alternator output test"
+      ],
+      "image": null,
+      "image_url": "/images/hero-mechanic-bay.jpg",
+      "resolved_image_url": "/images/hero-mechanic-bay.jpg",
+      "addons": [
+        {
+          "id": 8,
+          "service": 6,
+          "name": "Engine Bay Flush",
+          "description": "Pre-drain internal sludge cleaner",
+          "price": "499.00",
+          "duration_minutes": 20,
+          "is_active": true
+        }
+      ],
+      "is_popular": true,
+      "is_active": true,
+      "created_at": "2026-12-02T12:22:31.034384+05:30",
+      "updated_at": "2026-12-03T17:30:27.413254+05:30"
+    },
+    {
+      "id": 7,
+      "category": 7,
+      "category_name": "Engine Oil Change",
+      "category_slug": "engine-oil-change",
+      "name": "Fully Synthetic Engine Oil & Filter Service",
+      "slug": "synthetic-engine-oil-filter-service",
+      "description": "Precision drain and refill using API SP / ACEA certified fully synthetic motor oil with genuine OEM oil filter replacement.",
+      "compatible_vehicle_types": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "compatible_vehicle_type_details": [
+        {
+          "id": 1,
+          "name": "Car",
+          "slug": "car",
+          "icon": "car",
+          "is_active": true,
+          "sort_order": 1
+        },
+        {
+          "id": 2,
+          "name": "SUV / 4x4",
+          "slug": "suv",
+          "icon": "truck",
+          "is_active": true,
+          "sort_order": 2
+        },
+        {
+          "id": 3,
+          "name": "Bike",
+          "slug": "bike",
+          "icon": "bike",
+          "is_active": true,
+          "sort_order": 3
+        },
+        {
+          "id": 4,
+          "name": "Scooter",
+          "slug": "scooter",
+          "icon": "gauge",
+          "is_active": true,
+          "sort_order": 4
+        }
+      ],
+      "pricing_type": "STARTING_FROM",
+      "base_price": "2199.00",
+      "estimated_duration_minutes": 60,
+      "included_work": [
+        "Old oil drain & sump plug washer replacement",
+        "OEM oil filter replacement",
+        "Fully synthetic oil refill to spec",
+        "Service interval indicator reset"
+      ],
+      "image": null,
+      "image_url": "/images/service-engine-oil.jpg",
+      "resolved_image_url": "/images/service-engine-oil.jpg",
+      "addons": [
+        {
+          "id": 9,
+          "service": 7,
+          "name": "Air Filter Replacement",
+          "description": "Fresh OEM intake air filter",
+          "price": "450.00",
+          "duration_minutes": 15,
+          "is_active": true
+        }
+      ],
+      "is_popular": false,
+      "is_active": true,
+      "created_at": "2026-12-02T12:22:31.042552+05:30",
+      "updated_at": "2026-12-03T17:30:27.464306+05:30"
+    },
+    {
+      "id": 8,
+      "category": 8,
+      "category_name": "Brake Inspection",
+      "category_slug": "brake-inspection",
+      "name": "Precision Brake Overhaul & Fluid Bleed",
+      "slug": "precision-brake-overhaul",
+      "description": "Complete inspection of brake pads, shoes, rotors, caliper slide pins, and moisture check on DOT-4 hydraulic brake fluid.",
+      "compatible_vehicle_types": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "compatible_vehicle_type_details": [
+        {
+          "id": 1,
+          "name": "Car",
+          "slug": "car",
+          "icon": "car",
+          "is_active": true,
+          "sort_order": 1
+        },
+        {
+          "id": 2,
+          "name": "SUV / 4x4",
+          "slug": "suv",
+          "icon": "truck",
+          "is_active": true,
+          "sort_order": 2
+        },
+        {
+          "id": 3,
+          "name": "Bike",
+          "slug": "bike",
+          "icon": "bike",
+          "is_active": true,
+          "sort_order": 3
+        },
+        {
+          "id": 4,
+          "name": "Scooter",
+          "slug": "scooter",
+          "icon": "gauge",
+          "is_active": true,
+          "sort_order": 4
+        }
+      ],
+      "pricing_type": "STARTING_FROM",
+      "base_price": "1299.00",
+      "estimated_duration_minutes": 60,
+      "included_work": [
+        "Front & rear pad/disc thickness measurement",
+        "Caliper slide-pin cleaning & high-temp grease",
+        "Rotor run-out & scoring inspection",
+        "Brake fluid moisture & level check"
+      ],
+      "image": null,
+      "image_url": "/images/service-mechanical.jpg",
+      "resolved_image_url": "/images/service-mechanical.jpg",
+      "addons": [
+        {
+          "id": 10,
+          "service": 8,
+          "name": "Full DOT-4 Brake Fluid Flush",
+          "description": "Complete hydraulic line bleed",
+          "price": "699.00",
+          "duration_minutes": 30,
+          "is_active": true
+        }
+      ],
+      "is_popular": false,
+      "is_active": true,
+      "created_at": "2026-12-02T12:22:31.059035+05:30",
+      "updated_at": "2026-12-03T17:30:27.481362+05:30"
+    },
+    {
+      "id": 9,
+      "category": 9,
+      "category_name": "AC Servicing",
+      "category_slug": "ac-servicing",
+      "name": "Climate Control & AC Cooling Service",
+      "slug": "climate-control-ac-service",
+      "description": "Automated refrigerant recovery & recharge, UV leak detection, condenser cleaning, and antibacterial evaporator foam flush.",
+      "compatible_vehicle_types": [
+        1,
+        2
+      ],
+      "compatible_vehicle_type_details": [
+        {
+          "id": 1,
+          "name": "Car",
+          "slug": "car",
+          "icon": "car",
+          "is_active": true,
+          "sort_order": 1
+        },
+        {
+          "id": 2,
+          "name": "SUV / 4x4",
+          "slug": "suv",
+          "icon": "truck",
+          "is_active": true,
+          "sort_order": 2
+        }
+      ],
+      "pricing_type": "STARTING_FROM",
+      "base_price": "1999.00",
+      "estimated_duration_minutes": 90,
+      "included_work": [
+        "Vent temperature & compressor pressure test",
+        "R134a / R1234yf gas recovery & recharge",
+        "Condenser fin chemical rinse",
+        "Cabin pollen filter inspection & vent sanitization"
+      ],
+      "image": null,
+      "image_url": "/images/service-ac.jpg",
+      "resolved_image_url": "/images/service-ac.jpg",
+      "addons": [
+        {
+          "id": 11,
+          "service": 9,
+          "name": "Activated Carbon Cabin Filter",
+          "description": "Upgraded HEPA/carbon filter",
+          "price": "650.00",
+          "duration_minutes": 15,
+          "is_active": true
+        }
+      ],
+      "is_popular": false,
+      "is_active": true,
+      "created_at": "2026-12-02T12:22:31.075339+05:30",
+      "updated_at": "2026-12-03T17:30:27.496256+05:30"
+    },
+    {
+      "id": 16,
+      "category": 10,
+      "category_name": "Other Garage Services",
+      "category_slug": "other-garage-services",
+      "name": "Battery Health, Terminal & Charging Service",
+      "slug": "battery-health-terminal-charging-service",
+      "description": "Cold-cranking amps (CCA) load diagnostic, alternator ripple test, terminal desulfation, and anti-corrosion terminal seal.",
+      "compatible_vehicle_types": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "compatible_vehicle_type_details": [
+        {
+          "id": 1,
+          "name": "Car",
+          "slug": "car",
+          "icon": "car",
+          "is_active": true,
+          "sort_order": 1
+        },
+        {
+          "id": 2,
+          "name": "SUV / 4x4",
+          "slug": "suv",
+          "icon": "truck",
+          "is_active": true,
+          "sort_order": 2
+        },
+        {
+          "id": 3,
+          "name": "Bike",
+          "slug": "bike",
+          "icon": "bike",
+          "is_active": true,
+          "sort_order": 3
+        },
+        {
+          "id": 4,
+          "name": "Scooter",
+          "slug": "scooter",
+          "icon": "gauge",
+          "is_active": true,
+          "sort_order": 4
+        }
+      ],
+      "pricing_type": "FIXED",
+      "base_price": "599.00",
+      "estimated_duration_minutes": 30,
+      "included_work": [
+        "Digital CCA load & state-of-health test",
+        "Alternator charging voltage & diode check",
+        "Battery post wire-brush & terminal grease seal",
+        "Parasitic drain baseline reading"
+      ],
+      "image": null,
+      "image_url": "/images/service-battery.jpg",
+      "resolved_image_url": "/images/service-battery.jpg",
+      "addons": [],
+      "is_popular": false,
+      "is_active": true,
+      "created_at": "2026-12-03T17:30:27.590647+05:30",
+      "updated_at": "2026-12-03T17:30:27.590688+05:30"
+    },
+    {
+      "id": 10,
+      "category": 10,
+      "category_name": "Other Garage Services",
+      "category_slug": "other-garage-services",
+      "name": "OBD-II Diagnostics & Electrical Health Check",
+      "slug": "obd-diagnostics-electrical-check",
+      "description": "Dealer-level computer diagnostics for warning lights, battery drain, charging systems, and sensor calibration.",
+      "compatible_vehicle_types": [
+        1,
+        2,
+        3
+      ],
+      "compatible_vehicle_type_details": [
+        {
+          "id": 1,
+          "name": "Car",
+          "slug": "car",
+          "icon": "car",
+          "is_active": true,
+          "sort_order": 1
+        },
+        {
+          "id": 2,
+          "name": "SUV / 4x4",
+          "slug": "suv",
+          "icon": "truck",
+          "is_active": true,
+          "sort_order": 2
+        },
+        {
+          "id": 3,
+          "name": "Bike",
+          "slug": "bike",
+          "icon": "bike",
+          "is_active": true,
+          "sort_order": 3
+        }
+      ],
+      "pricing_type": "FIXED",
+      "base_price": "899.00",
+      "estimated_duration_minutes": 45,
+      "included_work": [
+        "Full ECU/TCM/ABS module fault scan",
+        "Live sensor telemetry inspection",
+        "Battery CCA & starter cranking analysis",
+        "Detailed digital inspection summary"
+      ],
+      "image": null,
+      "image_url": "/images/service-obd.jpg",
+      "resolved_image_url": "/images/service-obd.jpg",
+      "addons": [],
+      "is_popular": false,
+      "is_active": true,
+      "created_at": "2026-12-02T12:22:31.102204+05:30",
+      "updated_at": "2026-12-03T17:30:27.512360+05:30"
+    },
+    {
+      "id": 15,
+      "category": 10,
+      "category_name": "Other Garage Services",
+      "category_slug": "other-garage-services",
+      "name": "Wheel Alignment, Balancing & Rotation",
+      "slug": "wheel-alignment-balancing-rotation",
+      "description": "Precision 4-wheel toe/camber alignment verification, computerized weight balancing, and tread-depth optimized tire rotation.",
+      "compatible_vehicle_types": [
+        1,
+        2
+      ],
+      "compatible_vehicle_type_details": [
+        {
+          "id": 1,
+          "name": "Car",
+          "slug": "car",
+          "icon": "car",
+          "is_active": true,
+          "sort_order": 1
+        },
+        {
+          "id": 2,
+          "name": "SUV / 4x4",
+          "slug": "suv",
+          "icon": "truck",
+          "is_active": true,
+          "sort_order": 2
+        }
+      ],
+      "pricing_type": "FIXED",
+      "base_price": "1199.00",
+      "estimated_duration_minutes": 60,
+      "included_work": [
+        "4-wheel laser camber, caster & toe check",
+        "Computerized wheel spin & clip/stick balance",
+        "Cross-pattern tire rotation & nitrogen top-up",
+        "Steering center & pull-test verification"
+      ],
+      "image": null,
+      "image_url": "/images/service-wheel.jpg",
+      "resolved_image_url": "/images/service-wheel.jpg",
+      "addons": [],
+      "is_popular": false,
+      "is_active": true,
+      "created_at": "2026-12-03T17:30:27.582952+05:30",
+      "updated_at": "2026-12-03T17:30:27.582987+05:30"
+    }
+  ],
+  "settings": {
+    "garage_name": "Axion Autoworks",
+    "tagline": "Precision Detailing, Diagnostics & Mechanical Care",
+    "logo_url": null,
+    "address": "Plot 42, Motorcraft Tech Park, Indiranagar, Bengaluru 560038",
+    "google_maps_url": "https://maps.google.com/?q=Indiranagar+Bengaluru",
+    "phone": "+91 98450 24680",
+    "email": "concierge@axionautoworks.local",
+    "currency_symbol": "₹",
+    "currency_code": "INR",
+    "tax_percentage": "18.00",
+    "opening_hours": {
+      "0": {
+        "open": "09:00",
+        "close": "20:00",
+        "is_closed": false
+      },
+      "1": {
+        "open": "09:00",
+        "close": "20:00",
+        "is_closed": false
+      },
+      "2": {
+        "open": "09:00",
+        "close": "20:00",
+        "is_closed": false
+      },
+      "3": {
+        "open": "09:00",
+        "close": "20:00",
+        "is_closed": false
+      },
+      "4": {
+        "open": "09:00",
+        "close": "20:00",
+        "is_closed": false
+      },
+      "5": {
+        "open": "09:00",
+        "close": "20:00",
+        "is_closed": false
+      },
+      "6": {
+        "open": "10:00",
+        "close": "17:00",
+        "is_closed": false
+      }
+    },
+    "holidays": [],
+    "slot_interval_minutes": 30,
+    "max_concurrent_bookings": 3,
+    "booking_lead_time_minutes": 30,
+    "enabled_payment_methods": [
+      "PAY_AT_GARAGE"
+    ],
+    "require_payment_before_booking": false,
+    "deposit_percentage": "25.00",
+    "cancellation_policy": "Free cancellation or rescheduling up to 4 hours before the scheduled slot.",
+    "booking_rules": {
+      "max_advance_days": 30,
+      "allow_guest_booking": true,
+      "allow_pickup_drop": true,
+      "sound_notifications_enabled": true,
+      "free_cancellation_hours": 4
+    },
+    "online_gateway_configured": false,
+    "whatsapp_configured": false
+  },
+  "reviews": [
+    {
+      "id": 3,
+      "booking": null,
+      "customer_name": "Arjun Nair",
+      "vehicle_label": "Triumph Street Triple RS",
+      "rating": 5,
+      "comment": "Finally a garage that understands sensor-safe bike washing and proper O-ring chain care. Bay 2 technicians knew every torque spec.",
+      "is_published": true,
+      "created_at": "2026-12-02T12:22:31.203629+05:30"
+    },
+    {
+      "id": 2,
+      "booking": null,
+      "customer_name": "Meera Deshmukh",
+      "vehicle_label": "Hyundai Creta SX",
+      "rating": 5,
+      "comment": "Brought my SUV in for AC servicing and cabin steam spa. Transparent billing with zero surprise add-ons and live status updates while I worked.",
+      "is_published": true,
+      "created_at": "2026-12-02T12:22:31.202337+05:30"
+    },
+    {
+      "id": 1,
+      "booking": null,
+      "customer_name": "Rohan Kulkarni",
+      "vehicle_label": "BMW 330i M Sport",
+      "rating": 5,
+      "comment": "Booked the 2-stage paint correction online. The slot confirmation was instant, and the gloss clarity on my black paint is genuinely showroom-grade.",
+      "is_published": true,
+      "created_at": "2026-12-02T12:22:31.126258+05:30"
+    }
+  ],
+  "offers": {
+    "available_offers": [
+      {
+        "id": 2,
+        "title": "10% Off Paint Correction Studio",
+        "slug": "studio-paint-gloss-10-off",
+        "description": "Enjoy 10% off 2-Stage Paint Correction & Gloss Seal on your car or SUV.",
+        "image": null,
+        "image_url": "/images/service-detailing.jpg",
+        "resolved_image_url": "/images/service-detailing.jpg",
+        "offer_type": "CAMPAIGN",
+        "discount_type": "PERCENTAGE",
+        "discount_value": "10.00",
+        "min_bill_amount": "2000.00",
+        "max_discount_amount": "1000.00",
+        "start_at": "2026-12-02T17:30:27.604703+05:30",
+        "end_at": "2027-06-01T17:30:27.604703+05:30",
+        "is_active": true,
+        "lifecycle_status": "ACTIVE",
+        "total_usage_limit": null,
+        "times_used": 0,
+        "per_customer_limit": 1,
+        "qualification_validity_days": null,
+        "customer_eligibility_rule": "ALL",
+        "eligible_services": [
+          4
+        ],
+        "eligible_service_names": [
+          "2-Stage Paint Correction & Gloss Seal"
+        ],
+        "eligible_vehicle_types": [],
+        "eligible_vehicle_type_names": [],
+        "trigger_service_categories": [],
+        "trigger_category_names": [],
+        "trigger_services": [],
+        "auto_unlock_offer": null,
+        "require_paid_for_trigger": true,
+        "qualified_count": 0,
+        "redeemed_count": 0,
+        "created_at": "2026-12-02T12:22:31.285851+05:30",
+        "updated_at": "2026-12-03T17:30:27.647550+05:30",
+        "is_eligible_for_me": true,
+        "eligibility_reason": "Available for online booking"
+      },
+      {
+        "id": 1,
+        "title": "30% Off Your Next Car Wash",
+        "slug": "next-car-wash-30-off",
+        "description": "Complete and pay for your first eligible car wash to automatically unlock 30% off your second car wash within 30 days.",
+        "image": null,
+        "image_url": "/images/service-wash.jpg",
+        "resolved_image_url": "/images/service-wash.jpg",
+        "offer_type": "NEXT_SERVICE_DISCOUNT",
+        "discount_type": "PERCENTAGE",
+        "discount_value": "30.00",
+        "min_bill_amount": "500.00",
+        "max_discount_amount": "500.00",
+        "start_at": "2026-12-02T17:30:27.604703+05:30",
+        "end_at": "2027-12-03T17:30:27.604703+05:30",
+        "is_active": true,
+        "lifecycle_status": "ACTIVE",
+        "total_usage_limit": null,
+        "times_used": 1,
+        "per_customer_limit": 1,
+        "qualification_validity_days": 30,
+        "customer_eligibility_rule": "QUALIFIED_ONLY",
+        "eligible_services": [
+          1
+        ],
+        "eligible_service_names": [
+          "Precision Snow Foam Car Wash"
+        ],
+        "eligible_vehicle_types": [],
+        "eligible_vehicle_type_names": [],
+        "trigger_service_categories": [
+          1
+        ],
+        "trigger_category_names": [
+          "Car Washing"
+        ],
+        "trigger_services": [],
+        "auto_unlock_offer": null,
+        "require_paid_for_trigger": true,
+        "qualified_count": 1,
+        "redeemed_count": 1,
+        "created_at": "2026-12-02T12:22:31.237522+05:30",
+        "updated_at": "2026-12-03T17:30:27.621004+05:30",
+        "is_eligible_for_me": false,
+        "eligibility_reason": "Sign in to check personal eligibility"
+      }
+    ],
+    "qualified_offers": [],
+    "redeemed_offers": [],
+    "expired_offers": []
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "Car Washing",
+      "slug": "car-washing",
+      "description": "pH-neutral snow foam, two-bucket hand wash & chassis rinse.",
+      "icon": "droplets",
+      "sort_order": 1,
+      "is_active": true,
+      "service_count": 2
+    },
+    {
+      "id": 2,
+      "name": "Bike Washing",
+      "slug": "bike-washing",
+      "description": "Precision high-pressure wash, chain degreasing & lube.",
+      "icon": "sparkles",
+      "sort_order": 2,
+      "is_active": true,
+      "service_count": 2
+    },
+    {
+      "id": 3,
+      "name": "Interior Cleaning",
+      "slug": "interior-cleaning",
+      "description": "Deep cabin vacuuming, steam sanitization & leather conditioning.",
+      "icon": "armchair",
+      "sort_order": 3,
+      "is_active": true,
+      "service_count": 2
+    },
+    {
+      "id": 4,
+      "name": "Exterior Detailing",
+      "slug": "exterior-detailing",
+      "description": "Clay bar decontamination, multi-stage paint correction & wax.",
+      "icon": "shield",
+      "sort_order": 4,
+      "is_active": true,
+      "service_count": 2
+    },
+    {
+      "id": 5,
+      "name": "Full Body Detailing",
+      "slug": "full-body-detailing",
+      "description": "Complete interior + exterior restoration & ceramic sealants.",
+      "icon": "gem",
+      "sort_order": 5,
+      "is_active": true,
+      "service_count": 1
+    },
+    {
+      "id": 6,
+      "name": "General Vehicle Servicing",
+      "slug": "general-vehicle-servicing",
+      "description": "Comprehensive periodic inspection, fluids & filters.",
+      "icon": "wrench",
+      "sort_order": 6,
+      "is_active": true,
+      "service_count": 1
+    },
+    {
+      "id": 7,
+      "name": "Engine Oil Change",
+      "slug": "engine-oil-change",
+      "description": "OEM-grade synthetic oil replacement & filter service.",
+      "icon": "fuel",
+      "sort_order": 7,
+      "is_active": true,
+      "service_count": 1
+    },
+    {
+      "id": 8,
+      "name": "Brake Inspection",
+      "slug": "brake-inspection",
+      "description": "Pad wear check, rotor inspection, caliper & brake fluid service.",
+      "icon": "disc",
+      "sort_order": 8,
+      "is_active": true,
+      "service_count": 1
+    },
+    {
+      "id": 9,
+      "name": "AC Servicing",
+      "slug": "ac-servicing",
+      "description": "Refrigerant recovery, leak test, coil flush & cabin filter.",
+      "icon": "wind",
+      "sort_order": 9,
+      "is_active": true,
+      "service_count": 1
+    },
+    {
+      "id": 10,
+      "name": "Other Garage Services",
+      "slug": "other-garage-services",
+      "description": "Diagnostics, battery health, wheel care & custom requests.",
+      "icon": "settings",
+      "sort_order": 10,
+      "is_active": true,
+      "service_count": 3
+    }
+  ]
+}

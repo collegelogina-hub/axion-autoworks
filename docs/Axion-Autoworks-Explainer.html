@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Axion Autoworks — Full Interactive Client Explainer (Hinglish)</title>
+  <style>
+    :root {
+      --bg: #f4f6fa;
+      --surface: #ffffff;
+      --surface-alt: #f8fafc;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --red: #ef233c;
+      --red-soft: #ffe4e6;
+      --red-ink: #9f1239;
+      --green-soft: #d1fae5;
+      --green-ink: #065f46;
+      --amber-soft: #fef3c7;
+      --amber-ink: #92400e;
+      --sky-soft: #e0f2fe;
+      --sky-ink: #0369a1;
+      --indigo-soft: #e0e7ff;
+      --indigo-ink: #3730a3;
+      --shadow: 0 12px 32px -18px rgba(15, 23, 42, 0.16);
+    }
+
+    html[data-theme="dark"] {
+      --bg: #090a0d;
+      --surface: #12141a;
+      --surface-alt: #171a22;
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --red-soft: rgba(239, 35, 60, 0.16);
+      --red-ink: #ff6b7d;
+      --green-soft: rgba(16, 185, 129, 0.16);
+      --green-ink: #34d399;
+      --amber-soft: rgba(245, 158, 11, 0.16);
+      --amber-ink: #fbbf24;
+      --sky-soft: rgba(56, 189, 248, 0.16);
+      --sky-ink: #38bdf8;
+      --indigo-soft: rgba(129, 140, 248, 0.16);
+      --indigo-ink: #a5b4fc;
+      --shadow: 0 18px 44px -18px rgba(0, 0, 0, 0.7);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+    }
+
+    .logo-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 9px;
+      background: #0f172a;
+      color: #fff;
+      border: 2px solid var(--red);
+      display: grid;
+      place-items: center;
+      font-size: 13px;
+      font-weight: 900;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .search-input {
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      font-size: 13px;
+      min-width: 220px;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--red); }
+
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      padding: 8px 13px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn:hover { border-color: var(--red); }
+    .btn-primary {
+      background: var(--red);
+      color: #fff;
+      border-color: var(--red);
+    }
+    .btn-primary:hover { filter: brightness(1.06); }
+
+    .layout {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 250px minmax(0, 1fr);
+      gap: 24px;
+      align-items: start;
+    }
+
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+    }
+    .sidebar-title {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin: 0 0 10px;
+    }
+    .nav-link {
+      display: block;
+      padding: 8px 10px;
+      border-radius: 8px;
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 3px;
+    }
+    .nav-link:hover {
+      background: var(--surface-alt);
+      color: var(--text);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e1b2e 60%, #3b0d18 100%);
+      color: #fff;
+      border-radius: 20px;
+      padding: 32px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+    .hero-tag {
+      display: inline-block;
+      background: rgba(239, 35, 60, 0.22);
+      border: 1px solid rgba(239, 35, 60, 0.55);
+      color: #fda4af;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .hero h1 {
+      margin: 12px 0 8px;
+      font-size: clamp(24px, 3.4vw, 34px);
+      line-height: 1.18;
+    }
+    .hero p {
+      margin: 0;
+      color: #cbd5e1;
+      max-width: 780px;
+      font-size: 14.5px;
+    }
+    .hero-stats {
+      margin-top: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 10px;
+    }
+    .stat-box {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px;
+      padding: 11px 13px;
+    }
+    .stat-box strong { display: block; font-size: 18px; color: #fff; }
+    .stat-box span { font-size: 12px; color: #cbd5e1; }
+
+    .section {
+      margin-bottom: 30px;
+      scroll-margin-top: 84px;
+    }
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .section-head h2 {
+      margin: 0;
+      font-size: 21px;
+    }
+
+    .flow {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+    }
+    .step {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      box-shadow: var(--shadow);
+    }
+    .step-num {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--red);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+      margin-bottom: 8px;
+    }
+    .step strong { display: block; font-size: 14px; margin-bottom: 4px; }
+    .step span { font-size: 12.5px; color: var(--muted); }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+    .card h3 {
+      margin: 8px 0 6px;
+      font-size: 16px;
+    }
+    .card p, .card li {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .card ul { padding-left: 18px; margin: 8px 0 0; }
+    .card li { margin-bottom: 5px; }
+
+    .pill {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .pill-red { background: var(--red-soft); color: var(--red-ink); }
+    .pill-green { background: var(--green-soft); color: var(--green-ink); }
+    .pill-amber { background: var(--amber-soft); color: var(--amber-ink); }
+    .pill-sky { background: var(--sky-soft); color: var(--sky-ink); }
+    .pill-indigo { background: var(--indigo-soft); color: var(--indigo-ink); }
+
+    details.accordion {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      margin-bottom: 10px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    details.accordion summary {
+      padding: 14px 18px;
+      font-weight: 700;
+      font-size: 15px;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    details.accordion summary::-webkit-details-marker { display: none; }
+    details.accordion[open] summary {
+      border-bottom: 1px solid var(--border);
+      background: var(--surface-alt);
+    }
+    .acc-body {
+      padding: 14px 18px 16px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .acc-body ul { margin: 6px 0 0; padding-left: 18px; }
+    .acc-body li { margin-bottom: 5px; }
+
+    .talk-box {
+      background: var(--amber-soft);
+      border: 1px solid #f59e0b;
+      color: var(--amber-ink);
+      border-radius: 14px;
+      padding: 16px 18px;
+      font-size: 13.5px;
+      margin-top: 14px;
+    }
+
+    table.demo-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      font-size: 13.5px;
+    }
+    table.demo-table th, table.demo-table td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+    table.demo-table th {
+      background: var(--surface-alt);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+    }
+    table.demo-table tr:last-child td { border-bottom: none; }
+
+    /* Slide Mode */
+    .slide-deck {
+      display: none;
+      max-width: 1000px;
+      margin: 28px auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px;
+      box-shadow: var(--shadow);
+      min-height: 460px;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .slide-deck.active { display: flex; }
+    .hidden { display: none !important; }
+    .slide-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    code {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 6px;
+      font-size: 12px;
+    }
+
+    @media (max-width: 900px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { position: static; }
+    }
+    @media print {
+      .topbar, .sidebar, .slide-deck { display: none !important; }
+      .layout { display: block; padding: 0; }
+      .card, .step, details.accordion { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-badge">AX</div>
+      <div>
+        <div style="font-size: 15px;">Axion Autoworks — Full Interactive Explainer</div>
+        <div style="font-size: 11px; color: var(--muted); font-weight: 500;">Live URL: https://axion-autoworks.vercel.app</div>
+      </div>
+    </div>
+    <div class="controls">
+      <input
+        type="search"
+        id="searchBox"
+        class="search-input"
+        placeholder="Search feature (PIN, WhatsApp, GST, Stock...)"
+        oninput="searchFeatures(this.value)"
+      />
+      <button class="btn" id="expandBtn" onclick="toggleAllAccordions()">Expand All</button>
+      <button class="btn" id="modeBtn" onclick="toggleMode()">Slide Mode ON</button>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">Black Theme</button>
+      <button class="btn btn-primary" onclick="window.print()">Save PDF / Print</button>
+    </div>
+  </header>
+
+  <!-- SLIDE MODE -->
+  <section id="slideDeck" class="slide-deck">
+    <div>
+      <span class="pill pill-red" id="slideTag">Slide 1 / 8</span>
+      <h2 id="slideTitle" style="font-size: 28px; margin: 12px 0 8px;"></h2>
+      <p id="slideSubtitle" style="color: var(--muted); font-size: 15px; margin-bottom: 16px;"></p>
+      <ul id="slidePoints" style="font-size: 15.5px; line-height: 1.75; padding-left: 20px;"></ul>
+      <div class="talk-box" id="slideScript"></div>
+    </div>
+    <div class="slide-footer">
+      <span id="slideCounter">1 / 8</span>
+      <div style="display: flex; gap: 8px;">
+        <button class="btn" onclick="prevSlide()">&larr; Previous</button>
+        <button class="btn btn-primary" onclick="nextSlide()">Next &rarr;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FULL EXPLAINER LAYOUT -->
+  <div id="explainerView" class="layout">
+    <aside class="sidebar">
+      <p class="sidebar-title">Quick Navigation</p>
+      <a class="nav-link" href="#overview">1. Platform Overview</a>
+      <a class="nav-link" href="#journey">2. Customer Journey</a>
+      <a class="nav-link" href="#customer-features">3. Customer Portal Details</a>
+      <a class="nav-link" href="#owner-console">4. Owner Console (7 Tabs)</a>
+      <a class="nav-link" href="#security">5. Security &amp; Fraud Controls</a>
+      <a class="nav-link" href="#demo-script">6. 10-Min Client Demo Script</a>
+      <a class="nav-link" href="#faq">7. Client Sawal-Jawab (FAQ)</a>
+      <div style="margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border); font-size: 12px; color: var(--muted);">
+        <strong>Live Demo Site:</strong><br />
+        <a href="https://axion-autoworks.vercel.app" target="_blank" rel="noopener" style="color: var(--red); font-weight: 700; text-decoration: none;">axion-autoworks.vercel.app &rarr;</a>
+      </div>
+    </aside>
+
+    <main>
+      <section id="overview" class="hero">
+        <span class="hero-tag">Complete Digital Garage Platform • Hinglish Manual</span>
+        <h1>Axion Autoworks: Customer Booking App + Workshop Owner Console</h1>
+        <p>
+          Ye sirf ek website nahi hai — ye aapke garage ka poora <strong>Digital Operating System</strong> hai.
+          Customer bina call kiye slot book karta hai, live progress &amp; photos dekhta hai, extra parts approve karta hai, UPI/GST invoice pay karta hai;
+          aur Owner apne console se <strong>Pending Queue, Bays, Stock, Purchase Orders, Expenses aur Real Net Profit</strong> control karta hai.
+        </p>
+        <div class="hero-stats">
+          <div class="stat-box"><strong>4 Vehicle Types</strong><span>Car, SUV/4x4, Bike &amp; Scooter</span></div>
+          <div class="stat-box"><strong>7 Owner Tabs</strong><span>Queue, Calendar, Services, Offers, Stock, Expenses, Settings</span></div>
+          <div class="stat-box"><strong>Zero Fraud</strong><span>Pickup PIN + Extra-Part Approval + UTR Check</span></div>
+          <div class="stat-box"><strong>White &amp; Black</strong><span>Dual Theme + Push Notifications</span></div>
+        </div>
+      </section>
+
+      <!-- 2. CUSTOMER JOURNEY -->
+      <section id="journey" class="section">
+        <div class="section-head">
+          <h2>2. End-to-End Customer Journey (Step-by-Step)</h2>
+          <span class="pill pill-sky">6 Simple Steps</span>
+        </div>
+        <div class="flow">
+          <div class="step searchable">
+            <div class="step-num">1</div>
+            <strong>Website Explore</strong>
+            <span>Customer bina login ke Home, Services, Offers, Loyalty Credits, Advisor aur Track dekh sakta hai.</span>
+          </div>
+          <div class="step searchable">
+            <div class="step-num">2</div>
+            <strong>Book &amp; Login Gate</strong>
+            <span><code>Book Appointment</code> par click karte hi Login / Phone OTP aata hai; login ke baad seedha slot booking khulti hai.</span>
+          </div>
+          <div class="step searchable">
+            <div class="step-num">3</div>
+            <strong>Pickup &amp; Handover PIN</strong>
+            <span>Pickup choose karne par distance fee auto-calculate hoti hai aur customer ko ek secret Handover PIN milta hai.</span>
+          </div>
+          <div class="step searchable">
+            <div class="step-num">4</div>
+            <strong>Mobile Push Alerts</strong>
+            <span>Owner booking Accept kare ya Mark Arrived kare — customer ko mobile par sound + vibration notification aata hai.</span>
+          </div>
+          <div class="step searchable">
+            <div class="step-num">5</div>
+            <strong>Before/After &amp; Extra Parts</strong>
+            <span>Live Track page par Before/After photos dikhti hain; owner extra part add kare to customer Agree/Reject karta hai.</span>
+          </div>
+          <div class="step searchable">
+            <div class="step-num">6</div>
+            <strong>Pay, PDF &amp; Review Coins</strong>
+            <span>Service done hone par Payment Link + GST PDF Invoice milta hai; Google Review par bonus Loyalty Coins milte hain.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. CUSTOMER PORTAL -->
+      <section id="customer-features" class="section">
+        <div class="section-head">
+          <h2>3. Customer Portal — Har Page &amp; Feature Detail</h2>
+          <span class="pill pill-green">Public + Logged-In Experience</span>
+        </div>
+        <div class="grid">
+          <article class="card searchable">
+            <span class="pill pill-sky">01 Services &amp; Home</span>
+            <h3>Multi-Vehicle Service Catalog</h3>
+            <ul>
+              <li>Car, SUV/4x4, Bike aur Scooter ke alag-alag service rates aur time duration.</li>
+              <li>Har service ki apni studio photo (owner dwara custom upload + auto-crop supported).</li>
+              <li>Quick Book buttons aur Flagship Studio Offer banner.</li>
+            </ul>
+          </article>
+
+          <article class="card searchable">
+            <span class="pill pill-amber">02 Offers &amp; 03 Credits</span>
+            <h3>Offers, Care Passes &amp; Loyalty Coins</h3>
+            <ul>
+              <li>Guest user bhi <code>/credits</code> par Loyalty Rules aur Referral Program dekh sakta hai.</li>
+              <li>Login ke baad live Coin Wallet, Referral Code copy/share, aur Transaction History dikhti hai.</li>
+              <li>Google Review dene par customer ko verified reward coins milte hain + "Thanks for review" confirmation.</li>
+            </ul>
+          </article>
+
+          <article class="card searchable">
+            <span class="pill pill-indigo">04 Advisor &amp; 05 Track</span>
+            <h3>Live Job Tracking &amp; Before/After Gallery</h3>
+            <ul>
+              <li>Customer apni booking ref se live status (Pending &rarr; Accepted &rarr; Arrived &rarr; In Bay &rarr; Completed) dekh sakta hai.</li>
+              <li>Before &amp; After inspection photos clean side-by-side grid me dikhti hain.</li>
+              <li>Service complete hone par UPI payment link, UTR submission, aur GST PDF Invoice download.</li>
+            </ul>
+          </article>
+
+          <article class="card searchable">
+            <span class="pill pill-red">Mobile Alerts &amp; Theme</span>
+            <h3>Push Notifications + White/Black Mode</h3>
+            <ul>
+              <li>Customer app se bahar ho tab bhi mobile front par alert notification + vibrate + tone aata hai.</li>
+              <li>Header me 1-click <strong>White / Black</strong> theme toggle poori website ko light ya dark karta hai.</li>
+              <li>Header tabs hover par crisp visible rehte hain (koi hidden text bug nahi).</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. OWNER CONSOLE -->
+      <section id="owner-console" class="section">
+        <div class="section-head">
+          <h2>4. Owner Workshop Console (<code>/owner</code>) — Sabhi 7 Tabs</h2>
+          <span class="pill pill-red">Staff &amp; Owner Only</span>
+        </div>
+
+        <details class="accordion searchable" open>
+          <summary><span>Tab 1: Live Queue &amp; Analytics Dashboard</span><span class="pill pill-red">Floor Control</span></summary>
+          <div class="acc-body">
+            <ul>
+              <li><strong>Date Filter &amp; Daily Summary:</strong> <code>Today</code>, <code>Yesterday</code>, aur <code>Custom Date</code> calendar picker ke saath kisi bhi din ka hisaab aur Daily Summary popup.</li>
+              <li><strong>KPI Cards:</strong> Needs Your Approval, On The Workshop Floor, Today's/Selected Billing, Bay Availability Now, 7-Day &amp; 30-Day Revenue, aur <strong>30-Day Net Profit (Margin %)</strong>.</li>
+              <li><strong>Pending Approval Queue:</strong> Har request card par total ₹, customer phone (click-to-call), <code>TODAY</code> / <code>PICKUP</code> / <code>UTR</code> / <code>Pay</code> badges, aur bottom me <strong>1-Click Accept</strong>, <strong>Reject</strong>, aur <strong>Review</strong> buttons.</li>
+              <li><strong>Workshop Job Sheet:</strong> Status filters (All, Pending, Confirmed, Arrived, In Bay, Completed, Pickup Only), search bar, aur <strong>Export CSV</strong>.</li>
+              <li><strong>Booking Manage Modal:</strong> Handover PIN verify karke Arrived mark karna, technician assign karna, Before/After photos upload karna, Extra Part request bhejna, WhatsApp invoice bhejna, aur Google Review reward verify karna.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="accordion searchable">
+          <summary><span>Tab 2: Calendar (Bay &amp; Slot View)</span><span class="pill pill-sky">Scheduling</span></summary>
+          <div class="acc-body">
+            <ul>
+              <li>Date aur Bay ke hisaab se saare scheduled slots ek visual calendar me dikhte hain.</li>
+              <li>Peak hours aur free bays turant identify kar sakte hain taaki overbooking na ho.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="accordion searchable">
+          <summary><span>Tab 3: Services &amp; Photo Auto-Crop Manager</span><span class="pill pill-green">Catalog</span></summary>
+          <div class="acc-body">
+            <ul>
+              <li>Nayi service add karna, price/duration edit karna, aur vehicle type (Car/SUV/Bike/Scooter) wise rates set karna.</li>
+              <li><strong>Auto-Crop Photo Uploader:</strong> Owner apni photo upload kare ya Studio Gallery se choose kare — 16:9 auto-crop (Top / Center / Bottom focus) ke saath clean card render hota hai.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="accordion searchable">
+          <summary><span>Tab 4: Offers &amp; Credits (Marketing)</span><span class="pill pill-amber">Growth</span></summary>
+          <div class="acc-body">
+            <ul>
+              <li>Promotional Offers banana, 1-click <strong>Enable / Disable</strong> toggle, Extend +30d, aur Redemptions tracking.</li>
+              <li><strong>Care Passes</strong> (membership packages), <strong>Flagship Banner</strong>, <strong>Loyalty Credits Rules</strong> (dynamic Google Review bonus setting), aur <strong>Wallet Adjustments</strong>.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="accordion searchable">
+          <summary><span>Tab 5: Stock &amp; Purchase (Inventory, PO, GRN &amp; WhatsApp)</span><span class="pill pill-green">Inventory</span></summary>
+          <div class="acc-body">
+            <ul>
+              <li><strong>Low Stock Alert Banner:</strong> Minimum stock se kam hone par alert + 1-click <code>Quick Reorder</code>.</li>
+              <li><strong>Purchase Orders (PO) &amp; GRN Bills:</strong> Supplier ko PO bhejna, receive karke Purchase Bill banana, aur Credit/UPI/Cash <code>Mark Paid</code> karna.</li>
+              <li><strong>Return to Supplier (Debit Notes) &amp; Stock Ledger:</strong> Damaged parts return aur har stock movement ka complete audit trail.</li>
+              <li><strong>Authentic WhatsApp Share + CSV Export:</strong> Ek click me supplier ko WhatsApp par PO, Bill ya Debit Note bhej sakte hain.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="accordion searchable">
+          <summary><span>Tab 6: Expenses &amp; Profit Tracking</span><span class="pill pill-red">Accounts</span></summary>
+          <div class="acc-body">
+            <ul>
+              <li>Workshop ke daily kharche (rent, electricity, salary, consumables, tools) record karna.</li>
+              <li>Dashboard automatically Collected Billing me se Expenses minus karke real <strong>Net Profit</strong> dikhata hai.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="accordion searchable">
+          <summary><span>Tab 7: Settings, Bays &amp; Dynamic Branding</span><span class="pill pill-indigo">Configuration</span></summary>
+          <div class="acc-body">
+            <ul>
+              <li>Garage Name, Tagline, Address, Logo upload — save karte hi Header, Splash Screen, <strong>Browser Tab Favicon</strong>, Customer Portal aur <strong>PDF Invoice</strong> sab update ho jaate hain.</li>
+              <li>Garage UPI ID (VPA), Payee Name, Deposit %, Pickup Base Fee / Radius / Allowed Pincodes, aur Handover PIN requirement toggle.</li>
+              <li>QR Standee Poster generator + Top bar me Sound Alert, Mobile Alerts aur White/Black theme switch.</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+
+      <!-- 5. SECURITY & FRAUD -->
+      <section id="security" class="section">
+        <div class="section-head">
+          <h2>5. Security, Fraud Control &amp; Role Isolation</h2>
+          <span class="pill pill-red">Zero Loopholes</span>
+        </div>
+        <div class="grid">
+          <article class="card searchable">
+            <span class="pill pill-red">Pickup Fraud Control</span>
+            <h3>Customer-Only Handover PIN</h3>
+            <p>
+              Handover PIN owner dashboard par pehle se show nahi hota. Ye sirf customer ke paas hota hai.
+              Pickup staff gaadi lene jaaye to customer se PIN pooch kar system me verify karta hai — tabhi job <code>Arrived</code> mark hoti hai.
+            </p>
+          </article>
+          <article class="card searchable">
+            <span class="pill pill-amber">Billing Transparency</span>
+            <h3>Extra-Part Digital Consent</h3>
+            <p>
+              Agar mechanic/owner service ke dauraan koi naya part ya kaam add karta hai, to customer ko live approval request jaati hai.
+              Customer <strong>Agree</strong> karega tabhi part bill me judega; <strong>Reject</strong> karne par nahi judega.
+            </p>
+          </article>
+          <article class="card searchable">
+            <span class="pill pill-green">Access Control</span>
+            <h3>Owner Route Isolation &amp; Multi-Tab Sign Out</h3>
+            <p>
+              Owner login karte hi seedha <code>/owner</code> khulta hai. Owner customer side dekhna chahe to pehle Sign Out karke customer account se login karna hoga.
+              Ek tab me Sign Out karne par sabhi open tabs turant logout ho jaate hain.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 6. LIVE CLIENT DEMO SCRIPT -->
+      <section id="demo-script" class="section">
+        <div class="section-head">
+          <h2>6. 10-Minute Live Client Demo Script (Step-by-Step)</h2>
+          <span class="pill pill-amber">Presentation Flow</span>
+        </div>
+        <table class="demo-table">
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Screen / URL</th>
+              <th>Kya Dikhana Hai</th>
+              <th>Client ko Kya Bolna Hai (Hinglish)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="searchable">
+              <td><strong>0–2 min</strong></td>
+              <td><code>/</code> &amp; <code>/services</code></td>
+              <td>White/Black theme switch, vehicle categories, service photos</td>
+              <td>"Sir, customer bina login ke aapki saari services, rates aur offers dekh sakta hai. Day/Night dono theme me site premium lagti hai."</td>
+            </tr>
+            <tr class="searchable">
+              <td><strong>2–4 min</strong></td>
+              <td><code>/book</code> &amp; <code>/track</code></td>
+              <td>Login gate, bay slot, pickup distance fee, Handover PIN, Before/After photos</td>
+              <td>"Booking par login hota hai. Pickup ke liye customer ke paas Handover PIN hota hai aur tracking me Before/After photos + Extra-Part approval milta hai."</td>
+            </tr>
+            <tr class="searchable">
+              <td><strong>4–6 min</strong></td>
+              <td><code>/owner</code> (Live Queue)</td>
+              <td>Pending Queue (Accept/Reject/Review), Today/Yesterday/Custom Date, Daily Summary</td>
+              <td>"Aapke desk par saari pending requests ek jagah aati hain. Ek click me Accept karein, aur kisi bhi date ka billing + net profit turant dekhein."</td>
+            </tr>
+            <tr class="searchable">
+              <td><strong>6–8 min</strong></td>
+              <td><code>Stock &amp; Expenses</code></td>
+              <td>Low Stock Alert, Purchase Bills, WhatsApp share icon, Net Profit</td>
+              <td>"Part kam hone par alert aata hai, supplier ko seedha WhatsApp se PO/Bill bhej sakte hain, aur expenses minus hokar asli profit dikhta hai."</td>
+            </tr>
+            <tr class="searchable">
+              <td><strong>8–10 min</strong></td>
+              <td><code>Settings &amp; Bays</code></td>
+              <td>Garage Name/Logo/UPI update, Dynamic Favicon, QR Poster</td>
+              <td>"Yahan apna naam, logo aur UPI ID dalte hi poori website, browser tab icon aur GST PDF invoice aapke brand me convert ho jaata hai."</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- 7. FAQ -->
+      <section id="faq" class="section">
+        <div class="section-head">
+          <h2>7. Client ke Common Sawal &amp; Jawab (FAQ)</h2>
+          <span class="pill pill-indigo">Objection Handling</span>
+        </div>
+
+        <details class="accordion searchable">
+          <summary><span>Q1: Kya customer ko har page par login karna padega?</span></summary>
+          <div class="acc-body">
+            Nahi. Customer poori website (Home, Services, Offers, Credits overview, Advisor, Track) bina login ke dekh sakta hai. Login sirf tab manga jaata hai jab wo actual booking (<code>/book</code>) ya apna personal dashboard/wallet kholta hai.
+          </div>
+        </details>
+
+        <details class="accordion searchable">
+          <summary><span>Q2: Agar customer app band kar de to kya usko notification milega?</span></summary>
+          <div class="acc-body">
+            Haan! Jab owner booking Accept karta hai ya gaadi Arrived mark karta hai, to browser/mobile Push Notification (vibrate + sound tone ke saath) customer ke phone ke front par aata hai.
+          </div>
+        </details>
+
+        <details class="accordion searchable">
+          <summary><span>Q3: Kya isme mera apna garage naam, logo aur UPI ID chalega?</span></summary>
+          <div class="acc-body">
+            Bilkul. <strong>Settings &amp; Bays</strong> tab me apna Garage Name, Logo aur UPI ID (VPA) save karte hi customer website, browser tab favicon, payment link aur GST PDF invoice sab par aapka hi brand aur UPI ID use hoga.
+          </div>
+        </details>
+
+        <details class="accordion searchable">
+          <summary><span>Q4: Staff ya pickup boy gaadi me koi fraud kare to kaise rokhenge?</span></summary>
+          <div class="acc-body">
+            Do layers hain: (1) <strong>Pickup Handover PIN</strong> sirf customer ke paas rehta hai, staff ko customer se PIN verify karna padta hai; (2) <strong>Extra-Part Approval</strong> me koi bhi extra part bina customer ke Agree kiye bill me add nahi hota.
+          </div>
+        </details>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const slides = [
+      {
+        tag: "Slide 1 / 8 • Intro",
+        title: "Axion Autoworks — Complete Digital Garage System",
+        subtitle: "Ek hi platform par Customer Booking App + Workshop Owner Console",
+        points: [
+          "Live Website: https://axion-autoworks.vercel.app",
+          "Car, SUV/4x4, Bike aur Scooter — sabhi vehicles ke liye smart booking",
+          "White (Light) aur Black (Dark) dono themes me fast & mobile-friendly experience",
+          "Manual register aur WhatsApp follow-up ki jagah 100% automated workflow"
+        ],
+        script: "Aaj main aapko ek aisa complete garage system dikha raha hoon jisme customer ki online booking se lekar aapke daily profit aur stock tak sab kuch ek jagah manage hota hai."
+      },
+      {
+        tag: "Slide 2 / 8 • Customer Experience",
+        title: "Customer Website & Smart Booking Flow",
+        subtitle: "Customer pehle poori website dekh sakta hai, booking par login karta hai",
+        points: [
+          "Public Pages: Home, Services, Offers, Loyalty Credits, Advisor aur Track Booking",
+          "Booking (/book) par jaate hi clean Login / Phone OTP gate",
+          "Live Bay availability dekh kar customer apna time slot choose karta hai",
+          "Pickup & Drop select karne par distance ke hisaab se automatic fee calculation"
+        ],
+        script: "Customer bina rukawat aapki saari services aur offers dekh sakta hai, aur jaise hi wo slot book karne jaata hai, uska account login hokar booking confirm hoti hai."
+      },
+      {
+        tag: "Slide 3 / 8 • Trust & Fraud Control",
+        title: "Pickup Handover PIN & Extra-Part Approval",
+        subtitle: "Customer ka bharosa aur workshop ke liye zero dispute",
+        points: [
+          "Handover PIN sirf customer ke paas hota hai — staff pickup par customer se PIN verify karega",
+          "Job ke beech koi extra part dalna ho to owner app se request bhejta hai",
+          "Customer apne phone se Extra Part Approve ya Reject kar sakta hai",
+          "Before & After service photos customer ko live tracking page par dikhti hain"
+        ],
+        script: "Gaadi pickup par fraud rokne ke liye PIN system hai, aur extra kharche par customer ki digital haan/naa record hoti hai — bill ke time koi behas nahi hogi."
+      },
+      {
+        tag: "Slide 4 / 8 • Payments & Loyalty",
+        title: "UPI Payment, GST Invoice & Google Review Coins",
+        subtitle: "Repeat customers badhane ka built-in loyalty engine",
+        points: [
+          "Service complete hote hi customer ko Payment Link aur GST PDF Invoice milta hai",
+          "Customer UPI/UTR reference submit karta hai jo seedha Owner Queue me dikhta hai",
+          "Google Review dene par customer ko Loyalty Coins reward milte hain",
+          "Referral program aur Care Passes se customers baar-baar wapas aate hain"
+        ],
+        script: "Service khatam hote hi payment link aur GST invoice jaata hai, aur Google Review par customer ko coins milte hain jisse aapke Google ratings aur repeat visits dono badhte hain."
+      },
+      {
+        tag: "Slide 5 / 8 • Owner Console",
+        title: "Owner Dashboard & Pending Approval Queue",
+        subtitle: "Workshop desk ke liye fast 1-click floor control",
+        points: [
+          "Owner login karte hi seedha /owner console khulta hai (full role isolation)",
+          "Pending Approval Queue card par hi total Rs., UTR, pickup badge aur phone dikhta hai",
+          "1-Click Accept, Reject ya full Review modal",
+          "Date Filter: Today, Yesterday aur Custom Date calendar + Daily Summary"
+        ],
+        script: "Aapke dashboard par sabse upar pending requests aati hain — ek click me Accept ya Reject karein, aur Today/Yesterday/Custom Date se kisi bhi din ka hisaab dekhein."
+      },
+      {
+        tag: "Slide 6 / 8 • Stock & Expenses",
+        title: "Stock, Purchase Orders, Expenses & Net Profit",
+        subtitle: "Har spare part aur kharche ka exact hisaab",
+        points: [
+          "Low Stock Alert + 1-Click Quick Reorder",
+          "Purchase Orders (PO), GRN Purchase Bills, Return Debit Notes aur Supplier Ledger",
+          "Authentic WhatsApp icon se supplier ko PO / Bill / Debit Note share karein",
+          "7-Day / 30-Day Revenue me se Expenses minus hokar real Net Profit dikhta hai"
+        ],
+        script: "Kaunsa part khatam ho raha hai, kis supplier ko kitna payment baaki hai, aur mahine ke end me asli profit kitna bacha — ye sab automatic calculate hota hai."
+      },
+      {
+        tag: "Slide 7 / 8 • Notifications & Branding",
+        title: "Mobile Push Alerts & Dynamic Garage Branding",
+        subtitle: "Aapka apna brand naam, logo aur live alerts",
+        points: [
+          "Booking accept hone ya arrival par customer ko mobile push notification + vibrate",
+          "Settings me Garage Name, Logo aur UPI ID badalte hi poori site aur PDF update",
+          "Browser tab icon (favicon) bhi garage logo ke hisaab se update hota hai",
+          "Offers Enable/Disable aur service photos auto-crop ke saath manage karein"
+        ],
+        script: "Ye poori website aapke garage ke naam, logo aur UPI ID par chalti hai — jab chahein settings se update kar sakte hain."
+      },
+      {
+        tag: "Slide 8 / 8 • Next Steps",
+        title: "Go-Live Checklist (Aaj hi Start Karne ke Steps)",
+        subtitle: "Sirf 10 minute me aapka garage live ho sakta hai",
+        points: [
+          "1. Settings & Bays me apna real Garage Name, Logo, UPI ID aur Bays set karein",
+          "2. Services tab me apni service prices aur photos confirm karein",
+          "3. Reception / Counter par QR Poster print karke lagayein",
+          "4. Live Demo URL par test booking karke team ko 5-minute training dein"
+        ],
+        script: "System poora ready aur live hai. Bas aapka real UPI ID aur service rates verify karke hum aaj hi customers ke liye isko launch kar sakte hain."
+      }
+    ];
+
+    let currentSlide = 0;
+    let slideMode = false;
+    let allExpanded = true;
+
+    function renderSlide() {
+      const s = slides[currentSlide];
+      document.getElementById("slideTag").textContent = s.tag;
+      document.getElementById("slideTitle").textContent = s.title;
+      document.getElementById("slideSubtitle").textContent = s.subtitle;
+      document.getElementById("slidePoints").innerHTML = s.points.map(p => `<li>${p}</li>`).join("");
+      document.getElementById("slideScript").innerHTML = `<strong>Speaker Note (Hinglish):</strong> ${s.script}`;
+      document.getElementById("slideCounter").textContent = `${currentSlide + 1} / ${slides.length}`;
+    }
+
+    function toggleMode() {
+      slideMode = !slideMode;
+      document.getElementById("slideDeck").classList.toggle("active", slideMode);
+      document.getElementById("explainerView").classList.toggle("hidden", slideMode);
+      document.getElementById("modeBtn").textContent = slideMode ? "Full Explainer View" : "Slide Mode ON";
+      if (slideMode) renderSlide();
+    }
+
+    function nextSlide() {
+      currentSlide = (currentSlide + 1) % slides.length;
+      renderSlide();
+    }
+
+    function prevSlide() {
+      currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+      renderSlide();
+    }
+
+    function toggleTheme() {
+      const html = document.documentElement;
+      const isLight = html.getAttribute("data-theme") === "light";
+      html.setAttribute("data-theme", isLight ? "dark" : "light");
+      document.getElementById("themeBtn").textContent = isLight ? "White Theme" : "Black Theme";
+    }
+
+    function toggleAllAccordions() {
+      allExpanded = !allExpanded;
+      document.querySelectorAll("details.accordion").forEach(d => {
+        d.open = allExpanded;
+      });
+      document.getElementById("expandBtn").textContent = allExpanded ? "Collapse All" : "Expand All";
+    }
+
+    function searchFeatures(query) {
+      const q = query.trim().toLowerCase();
+      document.querySelectorAll(".searchable").forEach(el => {
+        const match = !q || el.textContent.toLowerCase().includes(q);
+        el.classList.toggle("hidden", !match);
+        if (match && q && el.tagName === "DETAILS") el.open = true;
+      });
+    }
+
+    document.addEventListener("keydown", (e) => {
+      if (!slideMode) return;
+      if (e.key === "ArrowRight") nextSlide();
+      if (e.key === "ArrowLeft") prevSlide();
+    });
+  </script>
+</body>
+</html>

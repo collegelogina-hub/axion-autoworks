@@ -1,0 +1,333 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >> endobj
+3 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >> endobj
+6 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 7 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >> endobj
+7 0 obj << /Length 8344 >> stream
+0.035 0.039 0.051 rg 0 707.89 595.28 134 re f
+0.937 0.137 0.235 rg 0 703.89 595.28 4 re f
+1.000 1.000 1.000 rg
+42.34 778.57 m
+53.26 803.53 l
+57.94 803.53 l
+64.96 778.57 l
+60.28 778.57 l
+55.21 797.68 l
+47.02 778.57 l
+h f
+0.937 0.137 0.235 rg
+49.36 788.32 m
+59.11 788.32 l
+59.89 785.20 l
+48.19 785.20 l
+h f
+1.000 1.000 1.000 rg
+69.64 803.53 m
+74.71 803.53 l
+89.92 778.57 l
+84.85 778.57 l
+h f
+1.000 1.000 1.000 rg
+66.91 778.57 m
+75.41 789.68 l
+77.66 785.98 l
+71.98 778.57 l
+h f
+1.000 1.000 1.000 rg
+80.34 796.12 m
+86.02 803.53 l
+91.09 803.53 l
+82.59 792.42 l
+h f
+BT /F2 21 Tf 1.000 1.000 1.000 rg 100.00 801.89 Td (AXION AUTOWORKS) Tj ET
+BT /F2 9.5 Tf 0.937 0.137 0.235 rg 100.00 783.89 Td (COMPLETE PRESENTATION DECK & HINGLISH EXPLANATION GUIDE) Tj ET
+BT /F1 8.8 Tf 0.796 0.835 0.882 rg 40.00 753.89 Td (Is PDF mein poora Frontend, Backend, APIs, Database, Security aur Live Working Hinglish mein explained hai.) Tj ET
+BT /F1 8 Tf 0.580 0.639 0.722 rg 40.00 737.89 Td (Live App: https://axion-autoworks.vercel.app/   |   Car & Bike Service Platform   |   2026-12-08) Tj ET
+0.035 0.039 0.051 rg 40 655.89 515.28 22 re f
+0.937 0.137 0.235 rg 40 655.89 44 22 re f
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 48.00 663.39 Td (SLIDE 1) Tj ET
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 94.00 663.39 Td (PROJECT INTRODUCTION   AXION AUTOWORKS KYA HAI?) Tj ET
+BT /F1 8.8 Tf 0.200 0.255 0.333 rg 40.00 645.89 Td (Axion Autoworks ek modern, end-to-end Automotive Detailing, Diagnostics & Mechanical Service Platform hai) Tj ET
+BT /F1 8.8 Tf 0.200 0.255 0.333 rg 40.00 632.89 Td (jo Cars, SUVs, Bikes aur Scooters charo ke liye banaya gaya hai. Ismein Customer aur Garage Owner/Staff) Tj ET
+BT /F1 8.8 Tf 0.200 0.255 0.333 rg 40.00 619.89 Td (dono ke liye alag-alag real-time portals hain.) Tj ET
+0.937 0.137 0.235 rg 44.00 606.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 604.89 Td (Problem Jo Ye Solve Karta Hai:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 195.94 604.89 Td ( Traditional garages mein slot booking phone calls se hoti hai,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 592.39 Td (customer ko pata nahi chalta gaadi ka kaam kahan tak pahuncha, billing manual hoti hai, aur) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 579.89 Td (owner ke paas live revenue/expense tracking nahi hoti.) Tj ET
+0.937 0.137 0.235 rg 44.00 569.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 567.39 Td (Hamara Solution:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 130.17 567.39 Td ( Ek premium Black-Red-White web app + PWA jahan customer 4 steps mein bay slot) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 554.89 Td (book kare, live status track kare, loyalty credits kamaye/redeem kare, aur scannable QR ke) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 542.39 Td (saath corporate A4 GST invoice download kare.) Tj ET
+0.973 0.980 0.988 rg 40 480.39 515.28 59.5 re f
+0.937 0.137 0.235 rg 40 480.39 3.5 59.5 re f
+BT /F2 9 Tf 0.937 0.137 0.235 rg 50.00 526.89 Td (Presentation Opening Line \(Bolne Ke Liye\)) Tj ET
+BT /F1 8.6 Tf 0.118 0.161 0.231 rg 50.00 513.89 Td (Axion Autoworks ek full-stack digital garage platform hai jo Car & Bike owners ko seamless) Tj ET
+BT /F1 8.6 Tf 0.118 0.161 0.231 rg 50.00 501.39 Td (online booking + live bay tracking deta hai, aur Garage Owner ko ek real-time Workshop) Tj ET
+BT /F1 8.6 Tf 0.118 0.161 0.231 rg 50.00 488.89 Td (Console deta hai.) Tj ET
+0.035 0.039 0.051 rg 40 438.39 515.28 22 re f
+0.937 0.137 0.235 rg 40 438.39 44 22 re f
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 48.00 445.89 Td (SLIDE 2) Tj ET
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 94.00 445.89 Td (TECHNOLOGY STACK   KYA USE KIYA AUR KYUN?) Tj ET
+0.937 0.137 0.235 rg 40 415.39 3 11 re f
+BT /F2 10 Tf 0.035 0.039 0.051 rg 48.00 416.89 Td (Frontend Technologies \(User Interface\)) Tj ET
+0.937 0.137 0.235 rg 44.00 410.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 408.39 Td (React 19 + TypeScript:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 158.36 408.39 Td ( Component-based fast UI aur TypeScript se compile-time type safety \(bugs) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 395.89 Td (kam hote hain\).) Tj ET
+0.937 0.137 0.235 rg 44.00 385.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 383.39 Td (Vite 8 + Tailwind CSS v4:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 172.45 383.39 Td ( Ultra-fast bundling \(vendor code-splitting: three-vendor,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 370.89 Td (gsap-vendor, motion-vendor, react-vendor\) aur Obsidian Black \(#090A0D\) + Crimson Red \(#EF233C\)) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 358.39 Td (+ White theme.) Tj ET
+0.937 0.137 0.235 rg 44.00 347.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 345.89 Td (Framer Motion, GSAP & Three.js:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 200.64 345.89 Td ( Smooth page transitions, micro-animations, aur interactive) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 333.39 Td (visuals \(reduced-motion support ke saath\).) Tj ET
+0.937 0.137 0.235 rg 44.00 322.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 320.89 Td (PWA \(manifest + sw.js\):) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 163.05 320.89 Td ( Mobile par app ki tarah install ho sakta hai aur static assets offline) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 308.39 Td (cache hote hain \(axion-app-v2\).) Tj ET
+0.937 0.137 0.235 rg 40 282.89 3 11 re f
+BT /F2 10 Tf 0.035 0.039 0.051 rg 48.00 284.39 Td (Backend & Database Technologies \(Dual Deployment Architecture\)) Tj ET
+0.937 0.137 0.235 rg 44.00 277.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 275.89 Td (Mode 1   Vercel Serverless API \(Live Production\):) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 285.20 275.89 Td ( frontend/api/index.mjs Node.js serverless) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 263.39 Td (function ke roop mein /api/v1/* saare endpoints handle karta hai, plus invoice_pdf.mjs \(A4) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 250.89 Td (Vector PDF\) aur qr.mjs \(QR Matrix\). Data persistence Upstash Redis/Vercel KV + os.tmpdir\(\) se) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 238.39 Td (hota hai.) Tj ET
+0.937 0.137 0.235 rg 44.00 227.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 225.89 Td (Mode 2   Django REST + Channels Backend:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 242.92 225.89 Td ( backend/ folder mein 7 modular Django apps \(accounts,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 213.39 Td (operations, catalog, bookings, billing, notifications, loyalty\) hain, JWT auth, Django Channels) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 200.89 Td (WebSockets \(/ws/*\), ReportLab PDF, aur PostgreSQL/SQLite support ke saath.) Tj ET
+0.035 0.039 0.051 rg 40 162.39 515.28 22 re f
+0.937 0.137 0.235 rg 40 162.39 44 22 re f
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 48.00 169.89 Td (SLIDE 3) Tj ET
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 94.00 169.89 Td (SYSTEM ARCHITECTURE   REQUEST KAISE FLOW KARTI HAI?) Tj ET
+BT /F1 8.8 Tf 0.200 0.255 0.333 rg 40.00 152.39 Td (Jab user website par koi bhi button dabata hai \(jaise Book Appointment, Track Status, ya Mark Paid\), tab) Tj ET
+BT /F1 8.8 Tf 0.200 0.255 0.333 rg 40.00 139.39 Td (data frontend se backend tak is tarah travel karta hai:) Tj ET
+0.937 0.137 0.235 rg 44.00 126.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 124.39 Td (Step 1   React Page / Component:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 205.34 124.39 Td ( User action par frontend/src/api/client.ts ka apiRequest\(\)) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 111.89 Td (function call hota hai.) Tj ET
+0.937 0.137 0.235 rg 44.00 101.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 99.39 Td (Step 2   Auth & Headers Attach Hona:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 224.13 99.39 Td ( client.ts automatic localStorage se JWT Bearer Token) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 86.89 Td (uthata hai aur Authorization header mein lagata hai. Agar token expire ho \(401\), to) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 74.39 Td (/auth/refresh/ se naya token lekar request dubara bhejta hai.) Tj ET
+0.886 0.910 0.941 RG 0.8 w 40 42 m 555.28 42 l S
+BT /F1 7.8 Tf 0.392 0.455 0.545 rg 40.00 28.00 Td (Axion Autoworks Presentation Deck  |  Frontend + Backend + APIs Explained in Hinglish) Tj ET
+BT /F2 7.8 Tf 0.035 0.039 0.051 rg 510.28 28.00 Td (Page 1) Tj ET
+endstream endobj
+8 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 9 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >> endobj
+9 0 obj << /Length 9838 >> stream
+0.035 0.039 0.051 rg 0 805.89 595.28 36 re f
+0.937 0.137 0.235 rg 0 803.89 595.28 2 re f
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 40.00 819.89 Td (AXION AUTOWORKS   PRESENTATION GUIDE \(HINGLISH\)) Tj ET
+BT /F1 8.5 Tf 0.796 0.835 0.882 rg 500.28 819.89 Td (Slide 2) Tj ET
+0.937 0.137 0.235 rg 44.00 785.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 783.89 Td (Step 3   Vercel Routing \(vercel.json\):) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 233.52 783.89 Td ( Har /api/* request vercel.json ke rewrite rule se) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 771.39 Td (/api/index.mjs par jati hai \(aur security headers X-Frame-Options, nosniff, CORS check apply) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 758.89 Td (hote hain\).) Tj ET
+0.937 0.137 0.235 rg 44.00 748.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 746.39 Td (Step 4   Serverless Processing \(index.mjs\):) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 257.01 746.39 Td ( Backend sabse pehle rate-limit check karta hai) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 733.89 Td (\(HTTP 429 protection\), JWT verify karta hai, input validate karta hai, business logic chalata) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 721.39 Td (hai \(slots, state machine, GST, wallet credits\), aur state save karta hai.) Tj ET
+0.937 0.137 0.235 rg 44.00 710.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 708.89 Td (Step 5   Real-Time UI Update:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 191.24 708.89 Td ( Response aane par Customer Dashboard \(12s\) aur Owner Dashboard) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 696.39 Td (\(10s silent polling + ID-keyed reconciliation\) bina flicker kiye UI ko update karte hain.) Tj ET
+0.035 0.039 0.051 rg 40 657.89 515.28 22 re f
+0.937 0.137 0.235 rg 40 657.89 44 22 re f
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 48.00 665.39 Td (SLIDE 4) Tj ET
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 94.00 665.39 Td (CUSTOMER SIDE   START SE END TAK SAARE FEATURES) Tj ET
+0.937 0.137 0.235 rg 44.00 649.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 647.89 Td (1. Home & Services \(/ & /services\):) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 219.43 647.89 Td ( Hero showcase, Car/SUV/Bike/Scooter filters, Category) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 635.39 Td (dropdown, aur 250ms debounced search \(AbortController ke saath taaki fast typing par duplicate) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 622.89 Td (calls cancel na hon\).) Tj ET
+0.937 0.137 0.235 rg 44.00 612.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 610.39 Td (2. Smart Service Advisor \(/advisor\):) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 224.13 610.39 Td ( Customer apni gaadi ka type aur problem \(e.g. AC warm air,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 597.89 Td (brake squeak\) likhta hai -> POST /catalog/recommendations/ best matching packages score ke) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 585.39 Td (saath suggest karta hai.) Tj ET
+0.937 0.137 0.235 rg 44.00 574.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 572.89 Td (3. 4-Step Booking Wizard \(/book\):) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 210.03 572.89 Td ( Step 1: Saved gaadi chuno ya nayi gaadi add karo) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 560.39 Td (\(save_vehicle check hone par My Garage mein auto-save hoti hai\). Step 2: Service + Add-ons) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 547.89 Td (chuno. Step 3: Live slots dekho \(opening_hours, holidays aur service duration ke hisaab se\).) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 535.39 Td (Step 4: Promo Offer + Wallet Credits lagakar final GST bill dekho aur confirm karo.) Tj ET
+0.937 0.137 0.235 rg 44.00 524.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 522.89 Td (4. Live Tracking \(/track\):) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 177.15 522.89 Td ( AXN-YYYYMMDD-XXXX reference + phone/email daalte hi 6-stage timeline) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 510.39 Td (dikhti hai. Agar owner ne Before/After photos upload ki hain to BeforeAfterSlider dikhta hai.) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 497.89 Td (QR scan karne par bina PII leak kiye Verified Digital Record banner dikhta hai.) Tj ET
+0.937 0.137 0.235 rg 44.00 487.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 485.39 Td (5. Customer Dashboard & Wallet \(/dashboard & /credits\):) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 313.39 485.39 Td ( Active bookings \(Reschedule / Confirm) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 472.89 Td (Cancel popup -> redeemed credits auto-refund!\), Service History, Rate Service \(1-5 stars\), My) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 460.39 Td (Vehicles \(per-vehicle history\), Maintenance Reminders, Notification Centre, Support Callback,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 447.89 Td (aur Credits Wallet \(+ green earn, - red redeem\).) Tj ET
+0.035 0.039 0.051 rg 40 409.39 515.28 22 re f
+0.937 0.137 0.235 rg 40 409.39 44 22 re f
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 48.00 416.89 Td (SLIDE 5) Tj ET
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 94.00 416.89 Td (OWNER & STAFF CONSOLE \(/OWNER\)   WORKSHOP CONTROL) Tj ET
+BT /F1 8.8 Tf 0.200 0.255 0.333 rg 40.00 399.39 Td (Staff login karne par role ke hisaab se \(OWNER, MANAGER, TECHNICIAN\) Workshop Console khulta hai:) Tj ET
+0.937 0.137 0.235 rg 44.00 386.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 384.39 Td (Silent 10s Live Polling:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 167.75 384.39 Td ( In-flight lock, request sequence number, aur 15s mutation protection) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 371.89 Td (ke saath background mein har 10 second mein sync hota hai   pending requests kabhi blink ya) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 359.39 Td (gayab nahi hotin. Nayi PENDING booking aane par toast + sound chime bajta hai.) Tj ET
+0.937 0.137 0.235 rg 44.00 348.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 346.89 Td (5 Main Tabs:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 111.38 346.89 Td ( \(1\) Live Queue & Analytics \(KPIs, Revenue chart, Car/Bike mix, Expenses & Net) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 334.39 Td (Profit tracker, Callbacks Inbox, Workshop Job Sheet + Export CSV\), \(2\) Calendar & Blocked) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 321.89 Td (Slots, \(3\) Services Catalogue CRUD, \(4\) Marketing \(Offers CRUD, Loyalty Rules, Manual Credit) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 309.39 Td (Adjust\), \(5\) Settings, Bays Toggle & Add Staff.) Tj ET
+0.937 0.137 0.235 rg 44.00 298.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 296.89 Td (Owner Booking Modal \(Full Job Lifecycle\):) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 247.62 296.89 Td ( Strict ALLOWED_TRANSITIONS state machine: PENDING ->) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 284.39 Td (ACCEPTED -> ARRIVED -> IN_PROGRESS -> COMPLETED \(ya RESCHEDULED / REJECTED / CANCELLED\). Ismein) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 271.89 Td (Technician Assignment, Cash/UPI/Card payment collection \(duplicate-PAID block ke saath\),) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 259.39 Td (Before/After compressed photos upload, Send Reminder, WhatsApp Invoice + Retry, Preview) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 246.89 Td (Invoice, aur PDF download sab ek jagah hai.) Tj ET
+0.035 0.039 0.051 rg 40 208.39 515.28 22 re f
+0.937 0.137 0.235 rg 40 208.39 44 22 re f
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 48.00 215.89 Td (SLIDE 6) Tj ET
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 94.00 215.89 Td (CORPORATE A4 PDF INVOICE & QR VERIFICATION KAISE KAAM KARTA HAI?) Tj ET
+0.937 0.137 0.235 rg 44.00 200.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 198.39 Td (Pure-JS Vector PDF Engine \(invoice_pdf.mjs\):) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 261.71 198.39 Td ( Kisi heavy external library ke bina direct PDF-1.4) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 185.89 Td (vector commands se A4 page generate hota hai   isliye text 100% selectable aur logo razor-sharp) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 173.39 Td (rehta hai.) Tj ET
+0.937 0.137 0.235 rg 44.00 162.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 160.89 Td (Dynamic Car & Bike Support:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 181.85 160.89 Td ( Booking ke vehicle_type ke hisaab se PDF mein automatic Car ya) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 148.39 Td (Motorcycle ka vector silhouette draw hota hai, aur web modal \(CorporateInvoiceModal.tsx\) mein) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 135.89 Td (vehicle ki photo dikhti hai.) Tj ET
+0.937 0.137 0.235 rg 44.00 125.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 123.39 Td (Multi-Page Overflow & CGST/SGST:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 205.34 123.39 Td ( Agar booking mein zyada services/add-ons hon to automatic Page) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 110.89 Td (2 shuru hota hai with running header & page-numbered footer. Indian INR invoices mein tax) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 98.39 Td (automatic CGST \(9%\) + SGST \(9%\) mein split hota hai.) Tj ET
+0.937 0.137 0.235 rg 44.00 87.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 85.89 Td (Scannable QR Code \(qr.mjs\):) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 181.85 85.89 Td ( Reed-Solomon error correction \(Model-2 ECC-M\) ke saath real) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 73.39 Td (scannable QR code generate hota hai jo /track?ref=AXN-... par le jata hai aur) Tj ET
+0.886 0.910 0.941 RG 0.8 w 40 42 m 555.28 42 l S
+BT /F1 7.8 Tf 0.392 0.455 0.545 rg 40.00 28.00 Td (Axion Autoworks Presentation Deck  |  Frontend + Backend + APIs Explained in Hinglish) Tj ET
+BT /F2 7.8 Tf 0.035 0.039 0.051 rg 510.28 28.00 Td (Page 2) Tj ET
+endstream endobj
+10 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 11 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >> endobj
+11 0 obj << /Length 8369 >> stream
+0.035 0.039 0.051 rg 0 805.89 595.28 36 re f
+0.937 0.137 0.235 rg 0 803.89 595.28 2 re f
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 40.00 819.89 Td (AXION AUTOWORKS   PRESENTATION GUIDE \(HINGLISH\)) Tj ET
+BT /F1 8.5 Tf 0.796 0.835 0.882 rg 500.28 819.89 Td (Slide 3) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 783.89 Td (/invoices/verify/:ref/ API se authenticity verify karta hai.) Tj ET
+0.035 0.039 0.051 rg 40 745.39 515.28 22 re f
+0.937 0.137 0.235 rg 40 745.39 44 22 re f
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 48.00 752.89 Td (SLIDE 7) Tj ET
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 94.00 752.89 Td (SAARE APIS KAISE KAAM KARTE HAIN? \(REST + WEBSOCKETS\)) Tj ET
+0.937 0.137 0.235 rg 44.00 737.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 735.39 Td (Auth & Staff APIs:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 139.56 735.39 Td ( POST /auth/register/ \(scrypt hash + 100 welcome credits\), POST /auth/login/) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 722.89 Td (\(Email, 10-digit Phone ya Username\), /auth/refresh/, /auth/logout/, GET/PATCH /auth/me/,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 710.39 Td (GET/POST /auth/staff/, PATCH /auth/staff/:id/.) Tj ET
+0.937 0.137 0.235 rg 44.00 699.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 697.89 Td (Catalog & Booking APIs:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 163.05 697.89 Td ( GET /settings/public/, /catalog/services/, /bookings/availability/;) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 685.39 Td (POST /catalog/recommendations/, /bookings/checkout-preview/, /bookings/ \(slot lock + credit) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 672.89 Td (deduct\), /bookings/track/, /support/callback/; GET /invoices/verify/:ref/.) Tj ET
+0.937 0.137 0.235 rg 44.00 662.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 660.39 Td (Customer APIs:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 120.77 660.39 Td ( GET /customer/bookings/ \(strictly scoped\), /customer/vehicles/,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 647.89 Td (/customer/reminders/ \(auto days-since calculation\), /customer/notifications/,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 635.39 Td (/customer/credits/, /customer/invoices/:ref/, /customer/invoices/:ref/pdf/; POST) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 622.89 Td (/customer/bookings/:ref/cancel/ \(auto credit refund\), /request-reschedule/, /review/.) Tj ET
+0.937 0.137 0.235 rg 44.00 612.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 610.39 Td (Owner Admin APIs:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 134.87 610.39 Td ( GET /admin/overview/ \(revenue, expenses, net profit\), /admin/bookings/,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 597.89 Td (/admin/notifications/, /admin/expenses/, /admin/support-requests/; POST) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 585.39 Td (/admin/bookings/:id/transition/, /payment/, /photos/, /assign-staff/, /send-whatsapp-invoice/,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 572.89 Td (/notifications/remind/:id/; CRUD /services/, /offers/, /bays/, /blocked-slots/.) Tj ET
+0.035 0.039 0.051 rg 40 534.39 515.28 22 re f
+0.937 0.137 0.235 rg 40 534.39 44 22 re f
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 48.00 541.89 Td (SLIDE 8) Tj ET
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 94.00 541.89 Td (SECURITY, VALIDATION & PERFORMANCE   PRESENTATION Q&A POINTS) Tj ET
+0.937 0.137 0.235 rg 44.00 526.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 524.39 Td (Data Isolation:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 125.47 524.39 Td ( Ek customer dusre customer ki bookings, vehicles ya invoices kabhi nahi dekh) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 511.89 Td (sakta \(/customer/bookings/, /customer/invoices/, DELETE /vehicles/ sab ownership verify karte) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 499.39 Td (hain\). Logout par saare tokens aur local caches wipe ho jaate hain.) Tj ET
+0.937 0.137 0.235 rg 44.00 488.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 486.89 Td (Password & Brute-Force Protection:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 214.73 486.89 Td ( Passwords crypto.scryptSync + random salt se hash hote hain) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 474.39 Td (aur timingSafeEqual se verify hote hain. Login/Register/Support par per-IP rate limiting \(HTTP) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 461.89 Td (429\) lagi hai.) Tj ET
+0.937 0.137 0.235 rg 44.00 451.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 449.39 Td (HTTP Headers, CORS & 431 Safety:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 205.34 449.39 Td ( vercel.json mein X-Frame-Options: DENY, nosniff,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 436.89 Td (Referrer-Policy set hai; CORS allowed origins tak limited hai; X-Axion-Bks header base64 photos) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 424.39 Td (strip karke <5.2KB rehta hai taaki HTTP 431 na aaye.) Tj ET
+0.937 0.137 0.235 rg 44.00 413.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 411.89 Td (Strict Input Validation:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 167.75 411.89 Td ( Past date booking block, 10-digit phone check, email regex check,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 399.39 Td (duplicate-PAID payment block, aur confirmation pop-ups accidental delete rokne ke liye.) Tj ET
+0.035 0.039 0.051 rg 40 360.89 515.28 22 re f
+0.937 0.137 0.235 rg 40 360.89 44 22 re f
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 48.00 368.39 Td (SLIDE 9) Tj ET
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 94.00 368.39 Td (5-MINUTE LIVE PRESENTATION DEMO FLOW \(STEP-BY-STEP\)) Tj ET
+0.937 0.137 0.235 rg 44.00 352.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 350.89 Td (Minute 1   Home & Services:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 181.85 350.89 Td ( https://axion-autoworks.vercel.app/ dikhayein, Car/Bike toggle aur) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 338.39 Td (live search demo karein, aur AI Service Advisor \(/advisor\) mein symptom daalkar recommendation) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 325.89 Td (dikhayein.) Tj ET
+0.937 0.137 0.235 rg 44.00 315.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 313.39 Td (Minute 2   Quick Booking:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 172.45 313.39 Td ( /book par gaadi select karke, service + add-on, live bay slot, aur) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 300.89 Td (promo/credits preview ke saath booking confirm karein -> AXN-... reference milega.) Tj ET
+0.937 0.137 0.235 rg 44.00 290.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 288.39 Td (Minute 3   Owner Console \(/owner\):) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 214.73 288.39 Td ( Owner login karke Pending Approval Queue dikhayein ->) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 275.89 Td (Booking open karke Accept -> Arrive -> Start -> Technician Assign -> Before/After Photos upload) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 263.39 Td (-> Mark Completed -> Collect UPI Payment -> Send WhatsApp Invoice dikhayein, aur Net Profit +) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 250.89 Td (CSV Export dikhayein.) Tj ET
+0.937 0.137 0.235 rg 44.00 240.39 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 238.39 Td (Minute 4   Customer Tracking & Invoice:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 238.22 238.39 Td ( Customer side /track par Before/After slider aur) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 225.89 Td (timeline dikhayein, fir /dashboard se Preview Invoice + Download A4 Corporate PDF \(logo,) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 213.39 Td (CGST/SGST, QR code\) aur Rate Service dikhayein.) Tj ET
+0.937 0.137 0.235 rg 44.00 202.89 3.5 3.5 re f
+BT /F2 8.7 Tf 0.035 0.039 0.051 rg 53.00 200.89 Td (Minute 5   Architecture & Scale Summary:) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 242.92 200.89 Td ( Explain karein ki same frontend Vercel Serverless +) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 188.39 Td (Upstash Redis par chal raha hai aur full Django + PostgreSQL + Channels WebSockets backend bhi) Tj ET
+BT /F1 8.7 Tf 0.200 0.255 0.333 rg 53.00 175.89 Td (ready hai.) Tj ET
+0.886 0.910 0.941 RG 0.8 w 40 42 m 555.28 42 l S
+BT /F1 7.8 Tf 0.392 0.455 0.545 rg 40.00 28.00 Td (Axion Autoworks Presentation Deck  |  Frontend + Backend + APIs Explained in Hinglish) Tj ET
+BT /F2 7.8 Tf 0.035 0.039 0.051 rg 510.28 28.00 Td (Page 3) Tj ET
+endstream endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000128 00000 n 
+0000000198 00000 n 
+0000000273 00000 n 
+0000000351 00000 n 
+0000000503 00000 n 
+0000008899 00000 n 
+0000009051 00000 n 
+0000018941 00000 n 
+0000019095 00000 n 
+trailer << /Size 12 /Root 1 0 R >>
+startxref
+27517
+%%EOF
